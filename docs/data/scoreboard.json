@@ -1,11 +1,11 @@
 {
   "overall": {
-    "n": 0,
-    "hit_rate": null,
-    "avg_pnl": null,
-    "cum_pnl": null,
-    "interval_coverage": null,
-    "avg_prob": null
+    "n": 16,
+    "hit_rate": 0.4375,
+    "avg_pnl": -1e-05,
+    "cum_pnl": -0.00017,
+    "interval_coverage": 1.0,
+    "avg_prob": 0.541
   },
   "operable_only": {
     "n": 0,
@@ -15,7 +15,72 @@
     "interval_coverage": null,
     "avg_prob": null
   },
-  "by_ticker": {},
+  "by_ticker": {
+    "AAPL": {
+      "n": 2,
+      "hit_rate": 0.5,
+      "avg_pnl": 0.0,
+      "cum_pnl": 0.0,
+      "interval_coverage": 1.0,
+      "avg_prob": 0.538
+    },
+    "AMZN": {
+      "n": 2,
+      "hit_rate": 1.0,
+      "avg_pnl": -3e-05,
+      "cum_pnl": -6e-05,
+      "interval_coverage": 1.0,
+      "avg_prob": 0.545
+    },
+    "GOOGL": {
+      "n": 2,
+      "hit_rate": 0.0,
+      "avg_pnl": -0.00041,
+      "cum_pnl": -0.00081,
+      "interval_coverage": 1.0,
+      "avg_prob": 0.569
+    },
+    "META": {
+      "n": 2,
+      "hit_rate": 0.0,
+      "avg_pnl": 0.0,
+      "cum_pnl": 0.0,
+      "interval_coverage": 1.0,
+      "avg_prob": 0.495
+    },
+    "MSFT": {
+      "n": 2,
+      "hit_rate": 0.5,
+      "avg_pnl": -0.00023,
+      "cum_pnl": -0.00047,
+      "interval_coverage": 1.0,
+      "avg_prob": 0.478
+    },
+    "NVDA": {
+      "n": 2,
+      "hit_rate": 0.5,
+      "avg_pnl": 0.00037,
+      "cum_pnl": 0.00074,
+      "interval_coverage": 1.0,
+      "avg_prob": 0.539
+    },
+    "QQQ": {
+      "n": 2,
+      "hit_rate": 1.0,
+      "avg_pnl": 0.00026,
+      "cum_pnl": 0.00052,
+      "interval_coverage": 1.0,
+      "avg_prob": 0.606
+    },
+    "SPY": {
+      "n": 2,
+      "hit_rate": 0.0,
+      "avg_pnl": -5e-05,
+      "cum_pnl": -9e-05,
+      "interval_coverage": 1.0,
+      "avg_prob": 0.558
+    }
+  },
   "equity_curve": [],
   "note": "Acierto medido en vivo sobre señales publicadas antes de conocerse el resultado. Sin reentrenamientos retroactivos."
 }

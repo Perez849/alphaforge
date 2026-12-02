@@ -53,7 +53,14 @@
           "position": 0.132,
           "anchor_price": 707.52,
           "verdict": "NO-GO",
-          "operable": false
+          "operable": false,
+          "exit_date": "2026-08-25",
+          "realized_return": 0.00348,
+          "realized_up": true,
+          "predicted_up": true,
+          "correct": true,
+          "pnl": 0.00039,
+          "in_interval": true
         },
         {
           "ticker": "NVDA",
@@ -64,7 +71,14 @@
           "position": 0.047,
           "anchor_price": 209.39,
           "verdict": "NO-GO",
-          "operable": false
+          "operable": false,
+          "exit_date": "2026-08-25",
+          "realized_return": 0.01634,
+          "realized_up": true,
+          "predicted_up": true,
+          "correct": true,
+          "pnl": 0.00074,
+          "in_interval": true
         },
         {
           "ticker": "GOOGL",
@@ -75,7 +89,14 @@
           "position": 0.04,
           "anchor_price": 348.46,
           "verdict": "NO-GO",
-          "operable": false
+          "operable": false,
+          "exit_date": "2026-08-25",
+          "realized_return": -0.00494,
+          "realized_up": false,
+          "predicted_up": true,
+          "correct": false,
+          "pnl": -0.00022,
+          "in_interval": true
         },
         {
           "ticker": "SPY",
@@ -86,7 +107,14 @@
           "position": 0.0,
           "anchor_price": 764.07,
           "verdict": "NO-GO",
-          "operable": false
+          "operable": false,
+          "exit_date": "2026-08-25",
+          "realized_return": -7e-05,
+          "realized_up": false,
+          "predicted_up": true,
+          "correct": false,
+          "pnl": -0.0,
+          "in_interval": true
         },
         {
           "ticker": "AAPL",
@@ -97,7 +125,14 @@
           "position": 0.0,
           "anchor_price": 311.5101,
           "verdict": "NO-GO",
-          "operable": false
+          "operable": false,
+          "exit_date": "2026-08-25",
+          "realized_return": -0.00592,
+          "realized_up": false,
+          "predicted_up": true,
+          "correct": false,
+          "pnl": -0.0,
+          "in_interval": true
         },
         {
           "ticker": "AMZN",
@@ -108,7 +143,14 @@
           "position": 0.0,
           "anchor_price": 261.82,
           "verdict": "NO-GO",
-          "operable": false
+          "operable": false,
+          "exit_date": "2026-08-25",
+          "realized_return": -0.0029,
+          "realized_up": false,
+          "predicted_up": false,
+          "correct": true,
+          "pnl": -0.0,
+          "in_interval": true
         },
         {
           "ticker": "META",
@@ -119,7 +161,14 @@
           "position": 0.0,
           "anchor_price": 560.215,
           "verdict": "NO-GO",
-          "operable": false
+          "operable": false,
+          "exit_date": "2026-08-25",
+          "realized_return": 0.01675,
+          "realized_up": true,
+          "predicted_up": false,
+          "correct": false,
+          "pnl": 0.0,
+          "in_interval": true
         },
         {
           "ticker": "MSFT",
@@ -130,10 +179,17 @@
           "position": -0.203,
           "anchor_price": 488.65,
           "verdict": "NO-GO",
-          "operable": false
+          "operable": false,
+          "exit_date": "2026-08-25",
+          "realized_return": 0.00432,
+          "realized_up": true,
+          "predicted_up": false,
+          "correct": false,
+          "pnl": -0.00098,
+          "in_interval": true
         }
       ],
-      "resolved": false
+      "resolved": true
     },
     {
       "date": "2026-08-25",
@@ -148,7 +204,14 @@
           "position": 0.116,
           "anchor_price": 709.49,
           "verdict": "NO-GO",
-          "operable": false
+          "operable": false,
+          "exit_date": "2026-08-26",
+          "realized_return": 0.00161,
+          "realized_up": true,
+          "predicted_up": true,
+          "correct": true,
+          "pnl": 0.00013,
+          "in_interval": true
         },
         {
           "ticker": "AMZN",
@@ -159,7 +222,14 @@
           "position": 0.32,
           "anchor_price": 260.2,
           "verdict": "NO-GO",
-          "operable": false
+          "operable": false,
+          "exit_date": "2026-08-26",
+          "realized_return": 0.00031,
+          "realized_up": true,
+          "predicted_up": true,
+          "correct": true,
+          "pnl": -6e-05,
+          "in_interval": true
         },
         {
           "ticker": "SPY",
@@ -170,7 +240,14 @@
           "position": 0.058,
           "anchor_price": 765.0,
           "verdict": "NO-GO",
-          "operable": false
+          "operable": false,
+          "exit_date": "2026-08-26",
+          "realized_return": -0.00107,
+          "realized_up": false,
+          "predicted_up": true,
+          "correct": false,
+          "pnl": -9e-05,
+          "in_interval": true
         },
         {
           "ticker": "GOOGL",
@@ -181,7 +258,14 @@
           "position": 0.044,
           "anchor_price": 346.24,
           "verdict": "NO-GO",
-          "operable": false
+          "operable": false,
+          "exit_date": "2026-08-26",
+          "realized_return": -0.01288,
+          "realized_up": false,
+          "predicted_up": true,
+          "correct": false,
+          "pnl": -0.00059,
+          "in_interval": true
         },
         {
           "ticker": "AAPL",
@@ -192,7 +276,14 @@
           "position": 0.0,
           "anchor_price": 308.995,
           "verdict": "NO-GO",
-          "operable": false
+          "operable": false,
+          "exit_date": "2026-08-26",
+          "realized_return": 0.01365,
+          "realized_up": true,
+          "predicted_up": true,
+          "correct": true,
+          "pnl": 0.0,
+          "in_interval": true
         },
         {
           "ticker": "MSFT",
@@ -203,7 +294,14 @@
           "position": 0.051,
           "anchor_price": 490.28,
           "verdict": "NO-GO",
-          "operable": false
+          "operable": false,
+          "exit_date": "2026-08-26",
+          "realized_return": 0.01047,
+          "realized_up": true,
+          "predicted_up": true,
+          "correct": true,
+          "pnl": 0.00051,
+          "in_interval": true
         },
         {
           "ticker": "NVDA",
@@ -214,7 +312,14 @@
           "position": 0.0,
           "anchor_price": 211.9205,
           "verdict": "NO-GO",
-          "operable": false
+          "operable": false,
+          "exit_date": "2026-08-26",
+          "realized_return": -0.01177,
+          "realized_up": false,
+          "predicted_up": true,
+          "correct": false,
+          "pnl": -0.0,
+          "in_interval": true
         },
         {
           "ticker": "META",
@@ -225,21 +330,123 @@
           "position": 0.0,
           "anchor_price": 566.09,
           "verdict": "NO-GO",
+          "operable": false,
+          "exit_date": "2026-08-26",
+          "realized_return": 0.01695,
+          "realized_up": true,
+          "predicted_up": false,
+          "correct": false,
+          "pnl": 0.0,
+          "in_interval": true
+        }
+      ],
+      "resolved": true
+    },
+    {
+      "date": "2026-12-02",
+      "anchor_et": "2026-12-02 11:48",
+      "signals": [
+        {
+          "ticker": "AMZN",
+          "prob_up": 0.6278,
+          "expected_return": 0.00284,
+          "ret_p10": -0.04338,
+          "ret_p90": 0.04082,
+          "position": 0.35,
+          "anchor_price": 262.145,
+          "verdict": "NO-GO",
+          "operable": false
+        },
+        {
+          "ticker": "SPY",
+          "prob_up": 0.5854,
+          "expected_return": 0.00719,
+          "ret_p10": -0.02889,
+          "ret_p90": 0.02254,
+          "position": 0.079,
+          "anchor_price": 738.62,
+          "verdict": "NO-GO",
+          "operable": false
+        },
+        {
+          "ticker": "NVDA",
+          "prob_up": 0.572,
+          "expected_return": -0.0197,
+          "ret_p10": -0.12013,
+          "ret_p90": 0.08601,
+          "position": 0.049,
+          "anchor_price": 151.49,
+          "verdict": "NO-GO",
+          "operable": false
+        },
+        {
+          "ticker": "AAPL",
+          "prob_up": 0.5585,
+          "expected_return": 0.00019,
+          "ret_p10": -0.02818,
+          "ret_p90": 0.02203,
+          "position": 0.019,
+          "anchor_price": 350.75,
+          "verdict": "NO-GO",
+          "operable": false
+        },
+        {
+          "ticker": "QQQ",
+          "prob_up": 0.5508,
+          "expected_return": 0.00012,
+          "ret_p10": -0.04395,
+          "ret_p90": 0.03307,
+          "position": 0.002,
+          "anchor_price": 665.5675,
+          "verdict": "NO-GO",
+          "operable": false
+        },
+        {
+          "ticker": "MSFT",
+          "prob_up": 0.5409,
+          "expected_return": -0.00506,
+          "ret_p10": -0.04655,
+          "ret_p90": 0.02915,
+          "position": 0.143,
+          "anchor_price": 471.22,
+          "verdict": "NO-GO",
+          "operable": false
+        },
+        {
+          "ticker": "GOOGL",
+          "prob_up": 0.5371,
+          "expected_return": 0.00336,
+          "ret_p10": -0.03984,
+          "ret_p90": 0.04145,
+          "position": 0.0,
+          "anchor_price": 293.3094,
+          "verdict": "NO-GO",
+          "operable": false
+        },
+        {
+          "ticker": "META",
+          "prob_up": 0.512,
+          "expected_return": -0.00351,
+          "ret_p10": -0.0367,
+          "ret_p90": 0.03636,
+          "position": 0.0,
+          "anchor_price": 644.99,
+          "verdict": "NO-GO",
           "operable": false
         }
       ],
       "resolved": false
     }
   ],
-  "updated_utc": "2026-08-25T19:18:26+00:00",
+  "updated_utc": "2026-12-02T16:48:54+00:00",
   "scoreboard": {
     "overall": {
-      "n": 0,
-      "hit_rate": null,
-      "avg_pnl": null,
-      "cum_pnl": null,
-      "interval_coverage": null,
-      "avg_prob": null
+      "n": 16,
+      "hit_rate": 0.4375,
+      "avg_pnl": -1e-05,
+      "cum_pnl": -0.00017,
+      "interval_coverage": 1.0,
+      "avg_prob": 0.541
     },
     "operable_only": {
       "n": 0,
@@ -249,7 +456,72 @@
       "interval_coverage": null,
       "avg_prob": null
     },
-    "by_ticker": {},
+    "by_ticker": {
+      "AAPL": {
+        "n": 2,
+        "hit_rate": 0.5,
+        "avg_pnl": 0.0,
+        "cum_pnl": 0.0,
+        "interval_coverage": 1.0,
+        "avg_prob": 0.538
+      },
+      "AMZN": {
+        "n": 2,
+        "hit_rate": 1.0,
+        "avg_pnl": -3e-05,
+        "cum_pnl": -6e-05,
+        "interval_coverage": 1.0,
+        "avg_prob": 0.545
+      },
+      "GOOGL": {
+        "n": 2,
+        "hit_rate": 0.0,
+        "avg_pnl": -0.00041,
+        "cum_pnl": -0.00081,
+        "interval_coverage": 1.0,
+        "avg_prob": 0.569
+      },
+      "META": {
+        "n": 2,
+        "hit_rate": 0.0,
+        "avg_pnl": 0.0,
+        "cum_pnl": 0.0,
+        "interval_coverage": 1.0,
+        "avg_prob": 0.495
+      },
+      "MSFT": {
+        "n": 2,
+        "hit_rate": 0.5,
+        "avg_pnl": -0.00023,
+        "cum_pnl": -0.00047,
+        "interval_coverage": 1.0,
+        "avg_prob": 0.478
+      },
+      "NVDA": {
+        "n": 2,
+        "hit_rate": 0.5,
+        "avg_pnl": 0.00037,
+        "cum_pnl": 0.00074,
+        "interval_coverage": 1.0,
+        "avg_prob": 0.539
+      },
+      "QQQ": {
+        "n": 2,
+        "hit_rate": 1.0,
+        "avg_pnl": 0.00026,
+        "cum_pnl": 0.00052,
+        "interval_coverage": 1.0,
+        "avg_prob": 0.606
+      },
+      "SPY": {
+        "n": 2,
+        "hit_rate": 0.0,
+        "avg_pnl": -5e-05,
+        "cum_pnl": -9e-05,
+        "interval_coverage": 1.0,
+        "avg_prob": 0.558
+      }
+    },
     "equity_curve": [],
     "note": "Acierto medido en vivo sobre señales publicadas antes de conocerse el resultado. Sin reentrenamientos retroactivos."
   }
