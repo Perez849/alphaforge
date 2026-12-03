@@ -439,16 +439,16 @@
     },
     {
       "date": "2026-12-03",
-      "anchor_et": "2026-12-03 14:59",
+      "anchor_et": "2026-12-03 15:18",
       "signals": [
         {
           "ticker": "AMZN",
           "prob_up": 0.6384,
           "expected_return": 0.01212,
-          "ret_p10": -0.0461,
+          "ret_p10": -0.04315,
           "ret_p90": 0.0376,
           "position": 0.35,
-          "anchor_price": 258.34,
+          "anchor_price": 258.6299,
           "verdict": "NO-GO",
           "operable": false
         },
@@ -459,18 +459,18 @@
           "ret_p10": -0.03647,
           "ret_p90": 0.03433,
           "position": 0.087,
-          "anchor_price": 290.86,
+          "anchor_price": 291.025,
           "verdict": "NO-GO",
           "operable": false
         },
         {
           "ticker": "SPY",
           "prob_up": 0.5482,
-          "expected_return": 0.00029,
-          "ret_p10": -0.0289,
+          "expected_return": -0.00333,
+          "ret_p10": -0.02892,
           "ret_p90": 0.0217,
           "position": 0.0,
-          "anchor_price": 737.52,
+          "anchor_price": 738.62,
           "verdict": "NO-GO",
           "operable": false
         },
@@ -481,29 +481,29 @@
           "ret_p10": -0.0381,
           "ret_p90": 0.02621,
           "position": 0.0,
-          "anchor_price": 346.19,
+          "anchor_price": 346.15,
           "verdict": "NO-GO",
           "operable": false
         },
         {
           "ticker": "QQQ",
           "prob_up": 0.5315,
-          "expected_return": -0.01514,
+          "expected_return": -0.01645,
           "ret_p10": -0.04459,
           "ret_p90": 0.02989,
           "position": 0.0,
-          "anchor_price": 670.17,
+          "anchor_price": 672.36,
           "verdict": "NO-GO",
           "operable": false
         },
         {
           "ticker": "MSFT",
           "prob_up": 0.53,
-          "expected_return": -0.00653,
-          "ret_p10": -0.04753,
+          "expected_return": -0.00562,
+          "ret_p10": -0.04825,
           "ret_p90": 0.02894,
           "position": 0.105,
-          "anchor_price": 468.1899,
+          "anchor_price": 467.46,
           "verdict": "NO-GO",
           "operable": false
         },
@@ -514,18 +514,18 @@
           "ret_p10": -0.03866,
           "ret_p90": 0.05051,
           "position": 0.0,
-          "anchor_price": 629.29,
+          "anchor_price": 630.0651,
           "verdict": "NO-GO",
           "operable": false
         },
         {
           "ticker": "NVDA",
-          "prob_up": 0.4948,
-          "expected_return": 0.00377,
-          "ret_p10": -0.14749,
+          "prob_up": 0.4878,
+          "expected_return": 0.00819,
+          "ret_p10": -0.14552,
           "ret_p90": 0.10096,
           "position": 0.0,
-          "anchor_price": 148.6199,
+          "anchor_price": 149.7,
           "verdict": "NO-GO",
           "operable": false
         }
@@ -533,7 +533,7 @@
       "resolved": false
     }
   ],
-  "updated_utc": "2026-12-03T20:00:09+00:00",
+  "updated_utc": "2026-12-03T20:18:44+00:00",
   "scoreboard": {
     "overall": {
       "n": 16,
