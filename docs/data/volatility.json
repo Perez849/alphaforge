@@ -1,61 +1,61 @@
 {
-  "generated": "2026-11-28T16:51:57+00:00",
+  "generated": "2026-12-05T17:06:47+00:00",
   "runs": {
     "AAPL@h1": {
       "verdict": "GO",
       "metrics": {
-        "n": 4478,
-        "r2_vs_media": 0.455681,
-        "har_r2_vs_media": 0.429756,
-        "r2_vs_har": 0.045463,
-        "qlike": 0.570366,
-        "qlike_har": 0.5854,
-        "qlike_mejora": 0.025681,
-        "dm_stat": -6.625596,
+        "n": 4483,
+        "r2_vs_media": 0.456824,
+        "har_r2_vs_media": 0.429571,
+        "r2_vs_har": 0.047776,
+        "qlike": 0.569817,
+        "qlike_har": 0.584976,
+        "qlike_mejora": 0.025913,
+        "dm_stat": -7.197172,
         "dm_pvalue": 0.0,
         "mz": {
-          "alpha": 0.018965,
-          "beta": 1.01641,
-          "r2": 0.336018
+          "alpha": 0.026247,
+          "beta": 1.019716,
+          "r2": 0.337261
         },
         "mz_har": {
-          "alpha": -0.112974,
-          "beta": 0.953608,
-          "r2": 0.307114
+          "alpha": -0.113857,
+          "beta": 0.953276,
+          "r2": 0.30684
         },
-        "corr": 0.57967,
+        "corr": 0.580741,
         "folds_mejor_que_har": 1.0,
-        "shrink_medio": 0.799625
+        "shrink_medio": 0.788125
       },
       "checks": [
         {
           "check": "predice algo",
           "pass": true,
-          "detail": "R2 frente a la media = 0.456",
+          "detail": "R2 frente a la media = 0.457",
           "critical": true
         },
         {
           "check": "bate a HAR-RV",
           "pass": true,
-          "detail": "R2 frente a HAR = 0.045 (HAR da 0.430 sobre la media)",
+          "detail": "R2 frente a HAR = 0.048 (HAR da 0.430 sobre la media)",
           "critical": true
         },
         {
           "check": "la mejora no es ruido",
           "pass": true,
-          "detail": "Diebold-Mariano t=-6.63, p=0.0000",
+          "detail": "Diebold-Mariano t=-7.20, p=0.0000",
           "critical": true
         },
         {
           "check": "mejora también en QLIKE",
           "pass": true,
-          "detail": "QLIKE 0.5704 frente a 0.5854 de HAR",
+          "detail": "QLIKE 0.5698 frente a 0.5850 de HAR",
           "critical": true
         },
         {
           "check": "predicción bien escalada",
           "pass": true,
-          "detail": "Mincer-Zarnowitz beta = 1.016 (ideal 1.0)",
+          "detail": "Mincer-Zarnowitz beta = 1.020 (ideal 1.0)",
           "critical": false
         },
         {
@@ -69,74 +69,74 @@
         {
           "fold": 0,
           "test_start": "2009-02-09",
-          "test_end": "2011-04-27",
-          "r2_vs_media": 0.5338114669064586,
-          "r2_vs_har": 0.029138422495295968,
-          "har_r2_vs_media": 0.5198197725655874,
-          "shrink": 0.388
+          "test_end": "2011-04-28",
+          "r2_vs_media": 0.537228410185755,
+          "r2_vs_har": 0.03564786150953059,
+          "har_r2_vs_media": 0.5201217777785655,
+          "shrink": 0.479
         },
         {
           "fold": 1,
-          "test_start": "2011-04-28",
-          "test_end": "2013-07-18",
-          "r2_vs_media": 0.422618575190399,
-          "r2_vs_har": 0.050432128870282145,
-          "har_r2_vs_media": 0.3919534955171977,
-          "shrink": 0.896
+          "test_start": "2011-04-29",
+          "test_end": "2013-07-22",
+          "r2_vs_media": 0.4209696446045349,
+          "r2_vs_har": 0.047760408086180095,
+          "har_r2_vs_media": 0.3919278716066358,
+          "shrink": 0.819
         },
         {
           "fold": 2,
-          "test_start": "2013-07-19",
-          "test_end": "2015-10-06",
-          "r2_vs_media": 0.5087038132820784,
-          "r2_vs_har": 0.06666284248377075,
-          "har_r2_vs_media": 0.47361338530082175,
-          "shrink": 0.853
+          "test_start": "2013-07-23",
+          "test_end": "2015-10-09",
+          "r2_vs_media": 0.5086085356878043,
+          "r2_vs_har": 0.06732115653932802,
+          "har_r2_vs_media": 0.4731396903044299,
+          "shrink": 0.839
         },
         {
           "fold": 3,
-          "test_start": "2015-10-07",
-          "test_end": "2017-12-22",
-          "r2_vs_media": 0.5803383338879704,
-          "r2_vs_har": 0.03304526591337109,
-          "har_r2_vs_media": 0.5659965753118363,
-          "shrink": 0.894
+          "test_start": "2015-10-12",
+          "test_end": "2017-12-29",
+          "r2_vs_media": 0.5809412593412304,
+          "r2_vs_har": 0.031303398884961475,
+          "har_r2_vs_media": 0.5673993898849203,
+          "shrink": 0.887
         },
         {
           "fold": 4,
-          "test_start": "2017-12-26",
-          "test_end": "2020-03-17",
-          "r2_vs_media": 0.4496584792900443,
-          "r2_vs_har": 0.06682280153548414,
-          "har_r2_vs_media": 0.4102497128996423,
+          "test_start": "2018-01-02",
+          "test_end": "2020-03-24",
+          "r2_vs_media": 0.4661393096097002,
+          "r2_vs_har": 0.07535808324218074,
+          "har_r2_vs_media": 0.42262979785489463,
           "shrink": 1.0
         },
         {
           "fold": 5,
-          "test_start": "2020-03-18",
-          "test_end": "2022-06-03",
-          "r2_vs_media": 0.36707217135852976,
-          "r2_vs_har": 0.030600372436394907,
-          "har_r2_vs_media": 0.3470929731712301,
-          "shrink": 0.824
+          "test_start": "2020-03-25",
+          "test_end": "2022-06-13",
+          "r2_vs_media": 0.34207659245669064,
+          "r2_vs_har": 0.03340358496361184,
+          "har_r2_vs_media": 0.31934011205851476,
+          "shrink": 0.815
         },
         {
           "fold": 6,
-          "test_start": "2022-06-06",
-          "test_end": "2024-08-26",
-          "r2_vs_media": 0.3287473657694777,
-          "r2_vs_har": 0.024724295891542236,
-          "har_r2_vs_media": 0.3117303841336396,
-          "shrink": 0.783
+          "test_start": "2022-06-14",
+          "test_end": "2024-09-05",
+          "r2_vs_media": 0.3292286880530394,
+          "r2_vs_har": 0.026650619728312397,
+          "har_r2_vs_media": 0.3108627533520075,
+          "shrink": 0.762
         },
         {
           "fold": 7,
-          "test_start": "2024-08-27",
-          "test_end": "2026-11-25",
-          "r2_vs_media": 0.2416894684894858,
-          "r2_vs_har": 0.058450250134766346,
-          "har_r2_vs_media": 0.19461448360104927,
-          "shrink": 0.759
+          "test_start": "2024-09-06",
+          "test_end": "2026-12-03",
+          "r2_vs_media": 0.2460377611602006,
+          "r2_vs_har": 0.061219045236105996,
+          "har_r2_vs_media": 0.19687096866017806,
+          "shrink": 0.704
         }
       ],
       "horizon": 1,
@@ -146,28 +146,28 @@
     "AAPL@h5": {
       "verdict": "REVISAR",
       "metrics": {
-        "n": 4475,
-        "r2_vs_media": 0.493317,
-        "har_r2_vs_media": 0.488529,
-        "r2_vs_har": 0.00936,
-        "qlike": 0.300029,
-        "qlike_har": 0.301485,
-        "qlike_mejora": 0.00483,
-        "dm_stat": -0.59611,
-        "dm_pvalue": 0.551102,
+        "n": 4480,
+        "r2_vs_media": 0.492732,
+        "har_r2_vs_media": 0.487993,
+        "r2_vs_har": 0.009255,
+        "qlike": 0.300163,
+        "qlike_har": 0.301486,
+        "qlike_mejora": 0.00439,
+        "dm_stat": -0.573154,
+        "dm_pvalue": 0.566541,
         "mz": {
-          "alpha": -0.219843,
-          "beta": 0.896635,
-          "r2": 0.322738
+          "alpha": -0.213992,
+          "beta": 0.899869,
+          "r2": 0.321194
         },
         "mz_har": {
-          "alpha": -0.256151,
-          "beta": 0.880536,
-          "r2": 0.323508
+          "alpha": -0.257908,
+          "beta": 0.87973,
+          "r2": 0.32288
         },
-        "corr": 0.5681,
+        "corr": 0.56674,
         "folds_mejor_que_har": 0.625,
-        "shrink_medio": 0.212
+        "shrink_medio": 0.22
       },
       "checks": [
         {
@@ -179,25 +179,25 @@
         {
           "check": "bate a HAR-RV",
           "pass": true,
-          "detail": "R2 frente a HAR = 0.009 (HAR da 0.489 sobre la media)",
+          "detail": "R2 frente a HAR = 0.009 (HAR da 0.488 sobre la media)",
           "critical": true
         },
         {
           "check": "la mejora no es ruido",
           "pass": false,
-          "detail": "Diebold-Mariano t=-0.60, p=0.5511",
+          "detail": "Diebold-Mariano t=-0.57, p=0.5665",
           "critical": true
         },
         {
           "check": "mejora también en QLIKE",
           "pass": true,
-          "detail": "QLIKE 0.3000 frente a 0.3015 de HAR",
+          "detail": "QLIKE 0.3002 frente a 0.3015 de HAR",
           "critical": true
         },
         {
           "check": "predicción bien escalada",
           "pass": true,
-          "detail": "Mincer-Zarnowitz beta = 0.897 (ideal 1.0)",
+          "detail": "Mincer-Zarnowitz beta = 0.900 (ideal 1.0)",
           "critical": false
         },
         {
@@ -211,74 +211,74 @@
         {
           "fold": 0,
           "test_start": "2009-02-09",
-          "test_end": "2011-04-27",
-          "r2_vs_media": 0.5635957625826251,
+          "test_end": "2011-04-28",
+          "r2_vs_media": 0.5640706208405981,
           "r2_vs_har": 0.0,
-          "har_r2_vs_media": 0.5635957625826251,
+          "har_r2_vs_media": 0.5640706208405981,
           "shrink": 0.0
         },
         {
           "fold": 1,
-          "test_start": "2011-04-28",
-          "test_end": "2013-07-18",
-          "r2_vs_media": 0.4439787167847986,
+          "test_start": "2011-04-29",
+          "test_end": "2013-07-22",
+          "r2_vs_media": 0.44023431192562146,
           "r2_vs_har": 0.0,
-          "har_r2_vs_media": 0.4439787167847986,
+          "har_r2_vs_media": 0.44023431192562146,
           "shrink": 0.0
         },
         {
           "fold": 2,
-          "test_start": "2013-07-19",
-          "test_end": "2015-10-06",
-          "r2_vs_media": 0.536747622096256,
-          "r2_vs_har": 0.05660512928807304,
-          "har_r2_vs_media": 0.5089517737634577,
-          "shrink": 0.154
+          "test_start": "2013-07-23",
+          "test_end": "2015-10-09",
+          "r2_vs_media": 0.5361299337853108,
+          "r2_vs_har": 0.05415517743084097,
+          "har_r2_vs_media": 0.5095706450507408,
+          "shrink": 0.148
         },
         {
           "fold": 3,
-          "test_start": "2015-10-07",
-          "test_end": "2017-12-22",
-          "r2_vs_media": 0.6780502711428376,
-          "r2_vs_har": 0.06821213984947061,
-          "har_r2_vs_media": 0.6544817306321722,
-          "shrink": 0.703
+          "test_start": "2015-10-12",
+          "test_end": "2017-12-29",
+          "r2_vs_media": 0.6793789579380196,
+          "r2_vs_har": 0.06249473895990276,
+          "har_r2_vs_media": 0.6580061409935198,
+          "shrink": 0.708
         },
         {
           "fold": 4,
-          "test_start": "2017-12-26",
-          "test_end": "2020-03-17",
-          "r2_vs_media": 0.3790118613139779,
-          "r2_vs_har": -0.1175778794375737,
-          "har_r2_vs_media": 0.444344640215555,
-          "shrink": 0.459
+          "test_start": "2018-01-02",
+          "test_end": "2020-03-24",
+          "r2_vs_media": 0.38678235711869013,
+          "r2_vs_har": -0.12335665118617656,
+          "har_r2_vs_media": 0.45412025447679494,
+          "shrink": 0.467
         },
         {
           "fold": 5,
-          "test_start": "2020-03-18",
-          "test_end": "2022-06-03",
-          "r2_vs_media": 0.38024982743485114,
-          "r2_vs_har": 0.006927545241127486,
-          "har_r2_vs_media": 0.37592653023929645,
-          "shrink": 0.032
+          "test_start": "2020-03-25",
+          "test_end": "2022-06-13",
+          "r2_vs_media": 0.3533477151554647,
+          "r2_vs_har": 0.008227827379001407,
+          "har_r2_vs_media": 0.3479830320953655,
+          "shrink": 0.043
         },
         {
           "fold": 6,
-          "test_start": "2022-06-06",
-          "test_end": "2024-08-26",
-          "r2_vs_media": 0.3686734851031227,
-          "r2_vs_har": 0.023943879684558245,
-          "har_r2_vs_media": 0.35318625460506803,
-          "shrink": 0.141
+          "test_start": "2022-06-14",
+          "test_end": "2024-09-05",
+          "r2_vs_media": 0.3680669671880292,
+          "r2_vs_har": 0.02945955590271221,
+          "har_r2_vs_media": 0.3488854208443215,
+          "shrink": 0.159
         },
         {
           "fold": 7,
-          "test_start": "2024-08-27",
-          "test_end": "2026-11-20",
-          "r2_vs_media": 0.26834754428438456,
-          "r2_vs_har": 0.04786407042424423,
-          "har_r2_vs_media": 0.23156722376644423,
-          "shrink": 0.207
+          "test_start": "2024-09-06",
+          "test_end": "2026-11-30",
+          "r2_vs_media": 0.2714793489219499,
+          "r2_vs_har": 0.058269703504166936,
+          "har_r2_vs_media": 0.22640202424317613,
+          "shrink": 0.235
         }
       ],
       "horizon": 5,
@@ -288,34 +288,34 @@
     "AMZN@h1": {
       "verdict": "GO",
       "metrics": {
-        "n": 4478,
-        "r2_vs_media": 0.432648,
-        "har_r2_vs_media": 0.414491,
-        "r2_vs_har": 0.03101,
-        "qlike": 0.580156,
-        "qlike_har": 0.597377,
-        "qlike_mejora": 0.028828,
-        "dm_stat": -6.012518,
+        "n": 4483,
+        "r2_vs_media": 0.432243,
+        "har_r2_vs_media": 0.414087,
+        "r2_vs_har": 0.030988,
+        "qlike": 0.581016,
+        "qlike_har": 0.597077,
+        "qlike_mejora": 0.0269,
+        "dm_stat": -6.056206,
         "dm_pvalue": 0.0,
         "mz": {
-          "alpha": 0.009611,
-          "beta": 1.013745,
-          "r2": 0.373857
+          "alpha": 0.010944,
+          "beta": 1.014546,
+          "r2": 0.373574
         },
         "mz_har": {
-          "alpha": -0.056113,
-          "beta": 0.977138,
-          "r2": 0.354322
+          "alpha": -0.056969,
+          "beta": 0.976721,
+          "r2": 0.354061
         },
-        "corr": 0.611438,
+        "corr": 0.611207,
         "folds_mejor_que_har": 1.0,
-        "shrink_medio": 0.673625
+        "shrink_medio": 0.67175
       },
       "checks": [
         {
           "check": "predice algo",
           "pass": true,
-          "detail": "R2 frente a la media = 0.433",
+          "detail": "R2 frente a la media = 0.432",
           "critical": true
         },
         {
@@ -327,19 +327,19 @@
         {
           "check": "la mejora no es ruido",
           "pass": true,
-          "detail": "Diebold-Mariano t=-6.01, p=0.0000",
+          "detail": "Diebold-Mariano t=-6.06, p=0.0000",
           "critical": true
         },
         {
           "check": "mejora también en QLIKE",
           "pass": true,
-          "detail": "QLIKE 0.5802 frente a 0.5974 de HAR",
+          "detail": "QLIKE 0.5810 frente a 0.5971 de HAR",
           "critical": true
         },
         {
           "check": "predicción bien escalada",
           "pass": true,
-          "detail": "Mincer-Zarnowitz beta = 1.014 (ideal 1.0)",
+          "detail": "Mincer-Zarnowitz beta = 1.015 (ideal 1.0)",
           "critical": false
         },
         {
@@ -353,74 +353,74 @@
         {
           "fold": 0,
           "test_start": "2009-02-09",
-          "test_end": "2011-04-27",
-          "r2_vs_media": 0.21497619242265664,
-          "r2_vs_har": 0.025796885173403283,
-          "har_r2_vs_media": 0.1941887727211038,
+          "test_end": "2011-04-28",
+          "r2_vs_media": 0.21673455201890413,
+          "r2_vs_har": 0.026029638870961658,
+          "har_r2_vs_media": 0.1958015569661432,
           "shrink": 1.0
         },
         {
           "fold": 1,
-          "test_start": "2011-04-28",
-          "test_end": "2013-07-18",
-          "r2_vs_media": 0.4042969368112518,
-          "r2_vs_har": 0.0406448351222477,
-          "har_r2_vs_media": 0.3790588876803963,
-          "shrink": 0.413
+          "test_start": "2011-04-29",
+          "test_end": "2013-07-22",
+          "r2_vs_media": 0.40172112611472643,
+          "r2_vs_har": 0.039302228408030326,
+          "har_r2_vs_media": 0.3772454859618678,
+          "shrink": 0.411
         },
         {
           "fold": 2,
-          "test_start": "2013-07-19",
-          "test_end": "2015-10-06",
-          "r2_vs_media": 0.4073321723742537,
-          "r2_vs_har": 0.014894470839763696,
-          "har_r2_vs_media": 0.3983712302061969,
-          "shrink": 0.691
+          "test_start": "2013-07-23",
+          "test_end": "2015-10-09",
+          "r2_vs_media": 0.40673160986263,
+          "r2_vs_har": 0.013081460170109138,
+          "har_r2_vs_media": 0.398867924560797,
+          "shrink": 0.68
         },
         {
           "fold": 3,
-          "test_start": "2015-10-07",
-          "test_end": "2017-12-22",
-          "r2_vs_media": 0.6369826000116634,
-          "r2_vs_har": 0.015888065719059208,
-          "har_r2_vs_media": 0.6311218395562068,
-          "shrink": 0.358
+          "test_start": "2015-10-12",
+          "test_end": "2017-12-29",
+          "r2_vs_media": 0.6389255787713389,
+          "r2_vs_har": 0.015609676966818364,
+          "har_r2_vs_media": 0.633199948455314,
+          "shrink": 0.336
         },
         {
           "fold": 4,
-          "test_start": "2017-12-26",
-          "test_end": "2020-03-17",
-          "r2_vs_media": 0.5190058198916171,
-          "r2_vs_har": 0.03230981073788852,
-          "har_r2_vs_media": 0.502946102538093,
-          "shrink": 0.52
+          "test_start": "2018-01-02",
+          "test_end": "2020-03-24",
+          "r2_vs_media": 0.5187084573135349,
+          "r2_vs_har": 0.029040562332764308,
+          "har_r2_vs_media": 0.5043134408963725,
+          "shrink": 0.549
         },
         {
           "fold": 5,
-          "test_start": "2020-03-18",
-          "test_end": "2022-06-03",
-          "r2_vs_media": 0.3657600341676712,
-          "r2_vs_har": 0.025828283097046878,
-          "har_r2_vs_media": 0.34894438544297035,
-          "shrink": 0.839
+          "test_start": "2020-03-25",
+          "test_end": "2022-06-13",
+          "r2_vs_media": 0.3599159218924347,
+          "r2_vs_har": 0.027258849492068138,
+          "har_r2_vs_media": 0.3419790272331591,
+          "shrink": 0.761
         },
         {
           "fold": 6,
-          "test_start": "2022-06-06",
-          "test_end": "2024-08-26",
-          "r2_vs_media": 0.35539126034238777,
-          "r2_vs_har": 0.054015709064103024,
-          "har_r2_vs_media": 0.3185840971842384,
-          "shrink": 0.67
+          "test_start": "2022-06-14",
+          "test_end": "2024-09-05",
+          "r2_vs_media": 0.34753185822559984,
+          "r2_vs_har": 0.05628020542827805,
+          "har_r2_vs_media": 0.3086209004755458,
+          "shrink": 0.718
         },
         {
           "fold": 7,
-          "test_start": "2024-08-27",
-          "test_end": "2026-11-25",
-          "r2_vs_media": 0.19958179946338772,
-          "r2_vs_har": 0.042514851128085285,
-          "har_r2_vs_media": 0.1640411326696345,
-          "shrink": 0.898
+          "test_start": "2024-09-06",
+          "test_end": "2026-12-03",
+          "r2_vs_media": 0.2022331805930303,
+          "r2_vs_har": 0.045375844435950885,
+          "har_r2_vs_media": 0.164313185710662,
+          "shrink": 0.919
         }
       ],
       "horizon": 1,
@@ -430,58 +430,58 @@
     "AMZN@h5": {
       "verdict": "NO-GO",
       "metrics": {
-        "n": 4475,
-        "r2_vs_media": 0.442943,
-        "har_r2_vs_media": 0.47359,
-        "r2_vs_har": -0.058218,
-        "qlike": 0.305353,
-        "qlike_har": 0.31513,
-        "qlike_mejora": 0.031025,
-        "dm_stat": 1.809611,
-        "dm_pvalue": 0.070356,
+        "n": 4480,
+        "r2_vs_media": 0.448272,
+        "har_r2_vs_media": 0.473663,
+        "r2_vs_har": -0.04824,
+        "qlike": 0.303919,
+        "qlike_har": 0.3147,
+        "qlike_mejora": 0.034258,
+        "dm_stat": 1.536356,
+        "dm_pvalue": 0.124451,
         "mz": {
-          "alpha": -0.202652,
-          "beta": 0.901446,
-          "r2": 0.369318
+          "alpha": -0.189553,
+          "beta": 0.908245,
+          "r2": 0.373653
         },
         "mz_har": {
-          "alpha": -0.141813,
-          "beta": 0.929303,
-          "r2": 0.394487
+          "alpha": -0.141642,
+          "beta": 0.929543,
+          "r2": 0.394846
         },
-        "corr": 0.607716,
+        "corr": 0.611272,
         "folds_mejor_que_har": 0.5,
-        "shrink_medio": 0.215375
+        "shrink_medio": 0.2255
       },
       "checks": [
         {
           "check": "predice algo",
           "pass": true,
-          "detail": "R2 frente a la media = 0.443",
+          "detail": "R2 frente a la media = 0.448",
           "critical": true
         },
         {
           "check": "bate a HAR-RV",
           "pass": false,
-          "detail": "R2 frente a HAR = -0.058 (HAR da 0.474 sobre la media)",
+          "detail": "R2 frente a HAR = -0.048 (HAR da 0.474 sobre la media)",
           "critical": true
         },
         {
           "check": "la mejora no es ruido",
           "pass": false,
-          "detail": "Diebold-Mariano t=1.81, p=0.0704",
+          "detail": "Diebold-Mariano t=1.54, p=0.1245",
           "critical": true
         },
         {
           "check": "mejora también en QLIKE",
           "pass": true,
-          "detail": "QLIKE 0.3054 frente a 0.3151 de HAR",
+          "detail": "QLIKE 0.3039 frente a 0.3147 de HAR",
           "critical": true
         },
         {
           "check": "predicción bien escalada",
           "pass": true,
-          "detail": "Mincer-Zarnowitz beta = 0.901 (ideal 1.0)",
+          "detail": "Mincer-Zarnowitz beta = 0.908 (ideal 1.0)",
           "critical": false
         },
         {
@@ -495,74 +495,74 @@
         {
           "fold": 0,
           "test_start": "2009-02-09",
-          "test_end": "2011-04-27",
-          "r2_vs_media": 0.2624745549111378,
+          "test_end": "2011-04-28",
+          "r2_vs_media": 0.2631377189804591,
           "r2_vs_har": 0.0,
-          "har_r2_vs_media": 0.2624745549111378,
+          "har_r2_vs_media": 0.2631377189804591,
           "shrink": 0.0
         },
         {
           "fold": 1,
-          "test_start": "2011-04-28",
-          "test_end": "2013-07-18",
-          "r2_vs_media": 0.5300905289244133,
-          "r2_vs_har": 0.07290638828054563,
-          "har_r2_vs_media": 0.49313697653027844,
+          "test_start": "2011-04-29",
+          "test_end": "2013-07-22",
+          "r2_vs_media": 0.5282091098760817,
+          "r2_vs_har": 0.07874763369972548,
+          "har_r2_vs_media": 0.4878809462182244,
           "shrink": 0.138
         },
         {
           "fold": 2,
-          "test_start": "2013-07-19",
-          "test_end": "2015-10-06",
-          "r2_vs_media": 0.12125306369493749,
-          "r2_vs_har": -0.49121482593251575,
-          "har_r2_vs_media": 0.4107174090389376,
-          "shrink": 0.649
+          "test_start": "2013-07-23",
+          "test_end": "2015-10-09",
+          "r2_vs_media": 0.1473476267114795,
+          "r2_vs_har": -0.45555000759781583,
+          "har_r2_vs_media": 0.4142060603635972,
+          "shrink": 0.635
         },
         {
           "fold": 3,
-          "test_start": "2015-10-07",
-          "test_end": "2017-12-22",
-          "r2_vs_media": 0.6691877077302208,
+          "test_start": "2015-10-12",
+          "test_end": "2017-12-29",
+          "r2_vs_media": 0.6719486676036828,
           "r2_vs_har": 0.0,
-          "har_r2_vs_media": 0.6691877077302208,
+          "har_r2_vs_media": 0.6719486676036828,
           "shrink": 0.0
         },
         {
           "fold": 4,
-          "test_start": "2017-12-26",
-          "test_end": "2020-03-17",
-          "r2_vs_media": 0.5038197292999076,
-          "r2_vs_har": -0.030147948141351355,
-          "har_r2_vs_media": 0.5183407668817595,
-          "shrink": 0.267
+          "test_start": "2018-01-02",
+          "test_end": "2020-03-24",
+          "r2_vs_media": 0.5019112798555363,
+          "r2_vs_har": -0.02101649928784277,
+          "har_r2_vs_media": 0.5121638871733416,
+          "shrink": 0.251
         },
         {
           "fold": 5,
-          "test_start": "2020-03-18",
-          "test_end": "2022-06-03",
-          "r2_vs_media": 0.38811396607358684,
-          "r2_vs_har": 0.008895295542415416,
-          "har_r2_vs_media": 0.382622208153791,
-          "shrink": 0.06
+          "test_start": "2020-03-25",
+          "test_end": "2022-06-13",
+          "r2_vs_media": 0.404926500271227,
+          "r2_vs_har": 0.012447397537790228,
+          "har_r2_vs_media": 0.3974260224264414,
+          "shrink": 0.084
         },
         {
           "fold": 6,
-          "test_start": "2022-06-06",
-          "test_end": "2024-08-26",
-          "r2_vs_media": 0.4447989094243915,
-          "r2_vs_har": 0.062398425730545326,
-          "har_r2_vs_media": 0.40784966044004234,
-          "shrink": 0.18
+          "test_start": "2022-06-14",
+          "test_end": "2024-09-05",
+          "r2_vs_media": 0.4343907632281697,
+          "r2_vs_har": 0.07129462639961992,
+          "har_r2_vs_media": 0.390970212028502,
+          "shrink": 0.237
         },
         {
           "fold": 7,
-          "test_start": "2024-08-27",
-          "test_end": "2026-11-20",
-          "r2_vs_media": 0.18922073053642208,
-          "r2_vs_har": 0.054795720315310104,
-          "har_r2_vs_media": 0.14221794495678197,
-          "shrink": 0.429
+          "test_start": "2024-09-06",
+          "test_end": "2026-11-30",
+          "r2_vs_media": 0.19903736718335263,
+          "r2_vs_har": 0.06328218417889653,
+          "har_r2_vs_media": 0.14492644498861862,
+          "shrink": 0.459
         }
       ],
       "horizon": 5,
@@ -572,28 +572,28 @@
     "GOOGL@h1": {
       "verdict": "REVISAR",
       "metrics": {
-        "n": 4478,
-        "r2_vs_media": 0.404756,
-        "har_r2_vs_media": 0.388453,
-        "r2_vs_har": 0.026659,
-        "qlike": 0.596772,
-        "qlike_har": 0.583754,
-        "qlike_mejora": -0.022301,
-        "dm_stat": -4.155761,
-        "dm_pvalue": 3.2e-05,
+        "n": 4483,
+        "r2_vs_media": 0.405012,
+        "har_r2_vs_media": 0.388528,
+        "r2_vs_har": 0.026957,
+        "qlike": 0.59557,
+        "qlike_har": 0.583745,
+        "qlike_mejora": -0.020257,
+        "dm_stat": -3.9789,
+        "dm_pvalue": 6.9e-05,
         "mz": {
-          "alpha": 0.056674,
-          "beta": 1.02437,
-          "r2": 0.351398
+          "alpha": 0.053907,
+          "beta": 1.024247,
+          "r2": 0.351295
         },
         "mz_har": {
-          "alpha": -0.037265,
-          "beta": 0.984184,
-          "r2": 0.333323
+          "alpha": -0.039657,
+          "beta": 0.98302,
+          "r2": 0.333205
         },
-        "corr": 0.592788,
+        "corr": 0.592701,
         "folds_mejor_que_har": 0.875,
-        "shrink_medio": 0.66775
+        "shrink_medio": 0.64375
       },
       "checks": [
         {
@@ -605,19 +605,19 @@
         {
           "check": "bate a HAR-RV",
           "pass": true,
-          "detail": "R2 frente a HAR = 0.027 (HAR da 0.388 sobre la media)",
+          "detail": "R2 frente a HAR = 0.027 (HAR da 0.389 sobre la media)",
           "critical": true
         },
         {
           "check": "la mejora no es ruido",
           "pass": true,
-          "detail": "Diebold-Mariano t=-4.16, p=0.0000",
+          "detail": "Diebold-Mariano t=-3.98, p=0.0001",
           "critical": true
         },
         {
           "check": "mejora también en QLIKE",
           "pass": false,
-          "detail": "QLIKE 0.5968 frente a 0.5838 de HAR",
+          "detail": "QLIKE 0.5956 frente a 0.5837 de HAR",
           "critical": true
         },
         {
@@ -637,74 +637,74 @@
         {
           "fold": 0,
           "test_start": "2009-02-09",
-          "test_end": "2011-04-27",
-          "r2_vs_media": 0.4436500674659525,
+          "test_end": "2011-04-28",
+          "r2_vs_media": 0.4451335013085873,
           "r2_vs_har": 0.0,
-          "har_r2_vs_media": 0.4436500674659525,
+          "har_r2_vs_media": 0.4451335013085873,
           "shrink": 0.0
         },
         {
           "fold": 1,
-          "test_start": "2011-04-28",
-          "test_end": "2013-07-18",
-          "r2_vs_media": 0.39736396786531114,
-          "r2_vs_har": 0.02970120715582869,
-          "har_r2_vs_media": 0.37891705464435077,
-          "shrink": 0.535
+          "test_start": "2011-04-29",
+          "test_end": "2013-07-22",
+          "r2_vs_media": 0.39512571591948165,
+          "r2_vs_har": 0.028314382650681535,
+          "har_r2_vs_media": 0.37750001309006964,
+          "shrink": 0.419
         },
         {
           "fold": 2,
-          "test_start": "2013-07-19",
-          "test_end": "2015-10-06",
-          "r2_vs_media": 0.45579623548602843,
-          "r2_vs_har": 0.023760155522748017,
-          "har_r2_vs_media": 0.44255116445756537,
-          "shrink": 0.9
+          "test_start": "2013-07-23",
+          "test_end": "2015-10-09",
+          "r2_vs_media": 0.4562168014500134,
+          "r2_vs_har": 0.027068652795769865,
+          "har_r2_vs_media": 0.44108780119730284,
+          "shrink": 0.974
         },
         {
           "fold": 3,
-          "test_start": "2015-10-07",
-          "test_end": "2017-12-22",
-          "r2_vs_media": 0.5274327886352583,
-          "r2_vs_har": 0.037841349168074134,
-          "har_r2_vs_media": 0.5088468923954084,
-          "shrink": 0.625
+          "test_start": "2015-10-12",
+          "test_end": "2017-12-29",
+          "r2_vs_media": 0.5247473157603919,
+          "r2_vs_har": 0.03052979910551068,
+          "har_r2_vs_media": 0.5097810290598799,
+          "shrink": 0.45
         },
         {
           "fold": 4,
-          "test_start": "2017-12-26",
-          "test_end": "2020-03-17",
-          "r2_vs_media": 0.4068509301435792,
-          "r2_vs_har": 0.05395158115599907,
-          "har_r2_vs_media": 0.3730246168782737,
-          "shrink": 0.492
+          "test_start": "2018-01-02",
+          "test_end": "2020-03-24",
+          "r2_vs_media": 0.43027520218080173,
+          "r2_vs_har": 0.05323720721319036,
+          "har_r2_vs_media": 0.3982391342796592,
+          "shrink": 0.502
         },
         {
           "fold": 5,
-          "test_start": "2020-03-18",
-          "test_end": "2022-06-03",
-          "r2_vs_media": 0.41585928383068016,
-          "r2_vs_har": 0.05356508240658686,
-          "har_r2_vs_media": 0.38279885356019205,
+          "test_start": "2020-03-25",
+          "test_end": "2022-06-13",
+          "r2_vs_media": 0.38700398351682175,
+          "r2_vs_har": 0.05086302920274932,
+          "har_r2_vs_media": 0.35415431561128907,
           "shrink": 1.0
         },
         {
           "fold": 6,
-          "test_start": "2022-06-06",
-          "test_end": "2024-08-26",
-          "r2_vs_media": 0.26448479983080775,
-          "r2_vs_har": 0.006904390414722239,
-          "har_r2_vs_media": 0.2593712095088735,
+          "test_start": "2022-06-14",
+          "test_end": "2024-09-05",
+          "r2_vs_media": 0.2646516879584915,
+          "r2_vs_har": 0.013263012041018762,
+          "har_r2_vs_media": 0.2547676624927766,
           "shrink": 1.0
         },
         {
           "fold": 7,
-          "test_start": "2024-08-27",
-          "test_end": "2026-11-25",
-          "r2_vs_media": 0.2477726619942251,
-          "r2_vs_har": 0.007575467619387322,
-          "har_r2_vs_media": 0.2420306900300584,
-          "shrink": 0.79
+          "test_start": "2024-09-06",
+          "test_end": "2026-12-03",
+          "r2_vs_media": 0.2551812198246791,
+          "r2_vs_har": 0.012299144863705425,
+          "har_r2_vs_media": 0.24590651480954517,
+          "shrink": 0.805
         }
       ],
       "horizon": 1,
@@ -712,60 +712,60 @@
       "ticker": "GOOGL"
     },
     "GOOGL@h5": {
-      "verdict": "NO-GO",
+      "verdict": "REVISAR",
       "metrics": {
-        "n": 4475,
-        "r2_vs_media": 0.482506,
-        "har_r2_vs_media": 0.47244,
-        "r2_vs_har": 0.019081,
-        "qlike": 0.29555,
-        "qlike_har": 0.294261,
-        "qlike_mejora": -0.00438,
-        "dm_stat": -1.538582,
-        "dm_pvalue": 0.123906,
+        "n": 4480,
+        "r2_vs_media": 0.485574,
+        "har_r2_vs_media": 0.473452,
+        "r2_vs_har": 0.023021,
+        "qlike": 0.296323,
+        "qlike_har": 0.294298,
+        "qlike_mejora": -0.006879,
+        "dm_stat": -1.982062,
+        "dm_pvalue": 0.047472,
         "mz": {
-          "alpha": 0.041056,
-          "beta": 1.026337,
-          "r2": 0.40189
+          "alpha": 0.039695,
+          "beta": 1.024045,
+          "r2": 0.405001
         },
         "mz_har": {
-          "alpha": -0.10057,
-          "beta": 0.952227,
-          "r2": 0.39234
+          "alpha": -0.100184,
+          "beta": 0.952498,
+          "r2": 0.393244
         },
-        "corr": 0.633948,
+        "corr": 0.636397,
         "folds_mejor_que_har": 0.625,
-        "shrink_medio": 0.21975
+        "shrink_medio": 0.21475
       },
       "checks": [
         {
           "check": "predice algo",
           "pass": true,
-          "detail": "R2 frente a la media = 0.483",
+          "detail": "R2 frente a la media = 0.486",
           "critical": true
         },
         {
           "check": "bate a HAR-RV",
           "pass": true,
-          "detail": "R2 frente a HAR = 0.019 (HAR da 0.472 sobre la media)",
+          "detail": "R2 frente a HAR = 0.023 (HAR da 0.473 sobre la media)",
           "critical": true
         },
         {
           "check": "la mejora no es ruido",
-          "pass": false,
-          "detail": "Diebold-Mariano t=-1.54, p=0.1239",
+          "pass": true,
+          "detail": "Diebold-Mariano t=-1.98, p=0.0475",
           "critical": true
         },
         {
           "check": "mejora también en QLIKE",
           "pass": false,
-          "detail": "QLIKE 0.2956 frente a 0.2943 de HAR",
+          "detail": "QLIKE 0.2963 frente a 0.2943 de HAR",
           "critical": true
         },
         {
           "check": "predicción bien escalada",
           "pass": true,
-          "detail": "Mincer-Zarnowitz beta = 1.026 (ideal 1.0)",
+          "detail": "Mincer-Zarnowitz beta = 1.024 (ideal 1.0)",
           "critical": false
         },
         {
@@ -779,74 +779,74 @@
         {
           "fold": 0,
           "test_start": "2009-02-09",
-          "test_end": "2011-04-27",
-          "r2_vs_media": 0.52175663268701,
+          "test_end": "2011-04-28",
+          "r2_vs_media": 0.5230522521324195,
           "r2_vs_har": 0.0,
-          "har_r2_vs_media": 0.52175663268701,
+          "har_r2_vs_media": 0.5230522521324195,
           "shrink": 0.0
         },
         {
           "fold": 1,
-          "test_start": "2011-04-28",
-          "test_end": "2013-07-18",
-          "r2_vs_media": 0.5362552957390394,
-          "r2_vs_har": 0.06937447947103637,
-          "har_r2_vs_media": 0.501684948423325,
-          "shrink": 0.199
+          "test_start": "2011-04-29",
+          "test_end": "2013-07-22",
+          "r2_vs_media": 0.5426138630456069,
+          "r2_vs_har": 0.08329432462630382,
+          "har_r2_vs_media": 0.5010545377414194,
+          "shrink": 0.212
         },
         {
           "fold": 2,
-          "test_start": "2013-07-19",
-          "test_end": "2015-10-06",
-          "r2_vs_media": 0.5303675280846185,
-          "r2_vs_har": 0.07041817419088381,
-          "har_r2_vs_media": 0.4947916806499425,
-          "shrink": 0.41
+          "test_start": "2013-07-23",
+          "test_end": "2015-10-09",
+          "r2_vs_media": 0.5313322192434093,
+          "r2_vs_har": 0.0775020201484038,
+          "har_r2_vs_media": 0.49195793270790034,
+          "shrink": 0.404
         },
         {
           "fold": 3,
-          "test_start": "2015-10-07",
-          "test_end": "2017-12-22",
-          "r2_vs_media": 0.5684204107771722,
-          "r2_vs_har": -0.02905700516762466,
-          "har_r2_vs_media": 0.5806067233830966,
-          "shrink": 0.472
+          "test_start": "2015-10-12",
+          "test_end": "2017-12-29",
+          "r2_vs_media": 0.5728724492171898,
+          "r2_vs_har": -0.020439980472048758,
+          "har_r2_vs_media": 0.5814280516672585,
+          "shrink": 0.391
         },
         {
           "fold": 4,
-          "test_start": "2017-12-26",
-          "test_end": "2020-03-17",
-          "r2_vs_media": 0.355248016234733,
-          "r2_vs_har": -0.0031460963832683486,
-          "har_r2_vs_media": 0.35727010642831736,
-          "shrink": 0.135
+          "test_start": "2018-01-02",
+          "test_end": "2020-03-24",
+          "r2_vs_media": 0.38262830215944266,
+          "r2_vs_har": -0.00501558059006646,
+          "har_r2_vs_media": 0.3857093265379179,
+          "shrink": 0.136
         },
         {
           "fold": 5,
-          "test_start": "2020-03-18",
-          "test_end": "2022-06-03",
-          "r2_vs_media": 0.48779169178204307,
-          "r2_vs_har": 0.020524646205282826,
-          "har_r2_vs_media": 0.47705850256104776,
-          "shrink": 0.13
+          "test_start": "2020-03-25",
+          "test_end": "2022-06-13",
+          "r2_vs_media": 0.4668463752864769,
+          "r2_vs_har": 0.019922232033360188,
+          "har_r2_vs_media": 0.4560088575219362,
+          "shrink": 0.147
         },
         {
           "fold": 6,
-          "test_start": "2022-06-06",
-          "test_end": "2024-08-26",
-          "r2_vs_media": 0.4296115778950911,
-          "r2_vs_har": 0.020460883330540636,
-          "har_r2_vs_media": 0.41769714716009276,
-          "shrink": 0.193
+          "test_start": "2022-06-14",
+          "test_end": "2024-09-05",
+          "r2_vs_media": 0.4191642517478571,
+          "r2_vs_har": 0.02206889370680698,
+          "har_r2_vs_media": 0.4060565774885958,
+          "shrink": 0.215
         },
         {
           "fold": 7,
-          "test_start": "2024-08-27",
-          "test_end": "2026-11-20",
-          "r2_vs_media": 0.3490935463937107,
-          "r2_vs_har": 0.015234738484269483,
-          "har_r2_vs_media": 0.3390237460200135,
-          "shrink": 0.219
+          "test_start": "2024-09-06",
+          "test_end": "2026-11-30",
+          "r2_vs_media": 0.36280468319907855,
+          "r2_vs_har": 0.01807841412317379,
+          "har_r2_vs_media": 0.35107311422232834,
+          "shrink": 0.213
         }
       ],
       "horizon": 5,
@@ -856,52 +856,52 @@
     "META@h1": {
       "verdict": "GO",
       "metrics": {
-        "n": 2622,
-        "r2_vs_media": 0.436162,
-        "har_r2_vs_media": 0.413001,
-        "r2_vs_har": 0.039457,
-        "qlike": 0.74734,
-        "qlike_har": 0.771803,
-        "qlike_mejora": 0.031695,
-        "dm_stat": -5.083065,
+        "n": 2627,
+        "r2_vs_media": 0.434837,
+        "har_r2_vs_media": 0.412733,
+        "r2_vs_har": 0.037639,
+        "qlike": 0.752004,
+        "qlike_har": 0.770873,
+        "qlike_mejora": 0.024478,
+        "dm_stat": -5.109725,
         "dm_pvalue": 0.0,
         "mz": {
-          "alpha": 0.061418,
-          "beta": 1.037051,
-          "r2": 0.398107
+          "alpha": 0.063448,
+          "beta": 1.036868,
+          "r2": 0.396713
         },
         "mz_har": {
-          "alpha": 0.023142,
-          "beta": 1.012885,
-          "r2": 0.372925
+          "alpha": 0.020958,
+          "beta": 1.011712,
+          "r2": 0.372636
         },
-        "corr": 0.630957,
+        "corr": 0.629852,
         "folds_mejor_que_har": 1.0,
-        "shrink_medio": 0.865625
+        "shrink_medio": 0.871
       },
       "checks": [
         {
           "check": "predice algo",
           "pass": true,
-          "detail": "R2 frente a la media = 0.436",
+          "detail": "R2 frente a la media = 0.435",
           "critical": true
         },
         {
           "check": "bate a HAR-RV",
           "pass": true,
-          "detail": "R2 frente a HAR = 0.039 (HAR da 0.413 sobre la media)",
+          "detail": "R2 frente a HAR = 0.038 (HAR da 0.413 sobre la media)",
           "critical": true
         },
         {
           "check": "la mejora no es ruido",
           "pass": true,
-          "detail": "Diebold-Mariano t=-5.08, p=0.0000",
+          "detail": "Diebold-Mariano t=-5.11, p=0.0000",
           "critical": true
         },
         {
           "check": "mejora también en QLIKE",
           "pass": true,
-          "detail": "QLIKE 0.7473 frente a 0.7718 de HAR",
+          "detail": "QLIKE 0.7520 frente a 0.7709 de HAR",
           "critical": true
         },
         {
@@ -921,73 +921,73 @@
         {
           "fold": 0,
           "test_start": "2016-06-23",
-          "test_end": "2017-10-09",
-          "r2_vs_media": 0.6919371941774155,
-          "r2_vs_har": 0.01695124580610652,
-          "har_r2_vs_media": 0.6866250992045679,
+          "test_end": "2017-10-10",
+          "r2_vs_media": 0.6918181288308065,
+          "r2_vs_har": 0.01717209417724319,
+          "har_r2_vs_media": 0.6864335359798268,
           "shrink": 1.0
         },
         {
           "fold": 1,
-          "test_start": "2017-10-10",
-          "test_end": "2019-01-29",
-          "r2_vs_media": 0.38399719486520456,
-          "r2_vs_har": 0.05050505916361425,
-          "har_r2_vs_media": 0.3512310822928931,
+          "test_start": "2017-10-11",
+          "test_end": "2019-01-31",
+          "r2_vs_media": 0.3746336474658454,
+          "r2_vs_har": 0.04527960119379004,
+          "har_r2_vs_media": 0.3449743471322936,
           "shrink": 1.0
         },
         {
           "fold": 2,
-          "test_start": "2019-01-30",
-          "test_end": "2020-05-15",
-          "r2_vs_media": 0.3873254691264575,
-          "r2_vs_har": 0.025998937336318417,
-          "har_r2_vs_media": 0.37097139381140865,
-          "shrink": 0.769
+          "test_start": "2019-02-01",
+          "test_end": "2020-05-20",
+          "r2_vs_media": 0.38844677356819246,
+          "r2_vs_har": 0.015554029822091198,
+          "har_r2_vs_media": 0.37878436708792884,
+          "shrink": 0.806
         },
         {
           "fold": 3,
-          "test_start": "2020-05-18",
-          "test_end": "2021-09-01",
-          "r2_vs_media": 0.26529892501701036,
-          "r2_vs_har": 0.020559673221838715,
-          "har_r2_vs_media": 0.24987663373044255,
-          "shrink": 0.916
+          "test_start": "2020-05-21",
+          "test_end": "2021-09-08",
+          "r2_vs_media": 0.26294298089726775,
+          "r2_vs_har": 0.027176099252411712,
+          "har_r2_vs_media": 0.24235309336425193,
+          "shrink": 0.87
         },
         {
           "fold": 4,
-          "test_start": "2021-09-02",
-          "test_end": "2022-12-19",
-          "r2_vs_media": 0.5369391597240539,
-          "r2_vs_har": 0.02728760769160421,
-          "har_r2_vs_media": 0.5239488630580396,
-          "shrink": 0.711
+          "test_start": "2021-09-09",
+          "test_end": "2022-12-27",
+          "r2_vs_media": 0.5360662395926207,
+          "r2_vs_har": 0.019777830576918953,
+          "har_r2_vs_media": 0.5267055011820108,
+          "shrink": 0.645
         },
         {
           "fold": 5,
-          "test_start": "2022-12-20",
-          "test_end": "2024-04-10",
-          "r2_vs_media": 0.19176843942543365,
-          "r2_vs_har": 0.029112111543114993,
-          "har_r2_vs_media": 0.1675335842749489,
-          "shrink": 0.768
+          "test_start": "2022-12-28",
+          "test_end": "2024-04-18",
+          "r2_vs_media": 0.18557769763723342,
+          "r2_vs_har": 0.030728401270493255,
+          "har_r2_vs_media": 0.15975841711416294,
+          "shrink": 0.839
         },
         {
           "fold": 6,
-          "test_start": "2024-04-11",
-          "test_end": "2025-07-31",
-          "r2_vs_media": 0.3078490286404125,
-          "r2_vs_har": 0.08153133596458739,
-          "har_r2_vs_media": 0.24640763646902064,
-          "shrink": 0.761
+          "test_start": "2024-04-19",
+          "test_end": "2025-08-11",
+          "r2_vs_media": 0.31405769727715316,
+          "r2_vs_har": 0.08776825271408462,
+          "har_r2_vs_media": 0.24806135637827564,
+          "shrink": 0.808
         },
         {
           "fold": 7,
-          "test_start": "2025-08-01",
-          "test_end": "2026-11-25",
-          "r2_vs_media": 0.17805038733359635,
-          "r2_vs_har": 0.05896613596034439,
-          "har_r2_vs_media": 0.12654619129438005,
+          "test_start": "2025-08-12",
+          "test_end": "2026-12-03",
+          "r2_vs_media": 0.1764529477394169,
+          "r2_vs_har": 0.055768991062790985,
+          "har_r2_vs_media": 0.12781189723102104,
           "shrink": 1.0
         }
       ],
@@ -998,28 +998,28 @@
     "META@h5": {
       "verdict": "GO",
       "metrics": {
-        "n": 2619,
-        "r2_vs_media": 0.482335,
-        "har_r2_vs_media": 0.464608,
-        "r2_vs_har": 0.033112,
-        "qlike": 0.415701,
-        "qlike_har": 0.427592,
-        "qlike_mejora": 0.02781,
-        "dm_stat": -4.722529,
+        "n": 2624,
+        "r2_vs_media": 0.481766,
+        "har_r2_vs_media": 0.464496,
+        "r2_vs_har": 0.032249,
+        "qlike": 0.415075,
+        "qlike_har": 0.426867,
+        "qlike_mejora": 0.027623,
+        "dm_stat": -4.7783,
         "dm_pvalue": 2e-06,
         "mz": {
-          "alpha": 0.073723,
-          "beta": 1.040724,
-          "r2": 0.433233
+          "alpha": 0.069836,
+          "beta": 1.038393,
+          "r2": 0.43236
         },
         "mz_har": {
-          "alpha": 0.017136,
-          "beta": 1.006444,
-          "r2": 0.412792
+          "alpha": 0.013576,
+          "beta": 1.004422,
+          "r2": 0.41248
         },
-        "corr": 0.658204,
+        "corr": 0.657541,
         "folds_mejor_que_har": 0.75,
-        "shrink_medio": 0.1095
+        "shrink_medio": 0.107375
       },
       "checks": [
         {
@@ -1031,25 +1031,25 @@
         {
           "check": "bate a HAR-RV",
           "pass": true,
-          "detail": "R2 frente a HAR = 0.033 (HAR da 0.465 sobre la media)",
+          "detail": "R2 frente a HAR = 0.032 (HAR da 0.464 sobre la media)",
           "critical": true
         },
         {
           "check": "la mejora no es ruido",
           "pass": true,
-          "detail": "Diebold-Mariano t=-4.72, p=0.0000",
+          "detail": "Diebold-Mariano t=-4.78, p=0.0000",
           "critical": true
         },
         {
           "check": "mejora también en QLIKE",
           "pass": true,
-          "detail": "QLIKE 0.4157 frente a 0.4276 de HAR",
+          "detail": "QLIKE 0.4151 frente a 0.4269 de HAR",
           "critical": true
         },
         {
           "check": "predicción bien escalada",
           "pass": true,
-          "detail": "Mincer-Zarnowitz beta = 1.041 (ideal 1.0)",
+          "detail": "Mincer-Zarnowitz beta = 1.038 (ideal 1.0)",
           "critical": false
         },
         {
@@ -1063,74 +1063,74 @@
         {
           "fold": 0,
           "test_start": "2016-06-23",
-          "test_end": "2017-10-09",
-          "r2_vs_media": 0.7574110659655915,
+          "test_end": "2017-10-10",
+          "r2_vs_media": 0.75627979138732,
           "r2_vs_har": 0.0,
-          "har_r2_vs_media": 0.7574110659655915,
+          "har_r2_vs_media": 0.75627979138732,
           "shrink": 0.0
         },
         {
           "fold": 1,
-          "test_start": "2017-10-10",
-          "test_end": "2019-01-29",
-          "r2_vs_media": 0.2409823280925747,
+          "test_start": "2017-10-11",
+          "test_end": "2019-01-31",
+          "r2_vs_media": 0.23506025056438407,
           "r2_vs_har": 0.0,
-          "har_r2_vs_media": 0.2409823280925747,
+          "har_r2_vs_media": 0.23506025056438407,
           "shrink": 0.0
         },
         {
           "fold": 2,
-          "test_start": "2019-01-30",
-          "test_end": "2020-05-15",
-          "r2_vs_media": 0.33775050683735464,
-          "r2_vs_har": 0.020799541852425163,
-          "har_r2_vs_media": 0.32368343207735917,
-          "shrink": 0.055
+          "test_start": "2019-02-01",
+          "test_end": "2020-05-20",
+          "r2_vs_media": 0.34543486335772966,
+          "r2_vs_har": 0.021532913119194474,
+          "har_r2_vs_media": 0.3310299902586218,
+          "shrink": 0.056
         },
         {
           "fold": 3,
-          "test_start": "2020-05-18",
-          "test_end": "2021-09-01",
-          "r2_vs_media": 0.2663358690942449,
-          "r2_vs_har": 0.005293906741110188,
-          "har_r2_vs_media": 0.2624312489108216,
-          "shrink": 0.033
+          "test_start": "2020-05-21",
+          "test_end": "2021-09-08",
+          "r2_vs_media": 0.2607305578212823,
+          "r2_vs_har": 0.0046391544939965446,
+          "har_r2_vs_media": 0.2572849881362358,
+          "shrink": 0.03
         },
         {
           "fold": 4,
-          "test_start": "2021-09-02",
-          "test_end": "2022-12-19",
-          "r2_vs_media": 0.6351833719479663,
-          "r2_vs_har": 0.0001904584417963262,
-          "har_r2_vs_media": 0.6351138763054143,
-          "shrink": 0.079
+          "test_start": "2021-09-09",
+          "test_end": "2022-12-27",
+          "r2_vs_media": 0.6347414384211496,
+          "r2_vs_har": 0.0018730738577958927,
+          "har_r2_vs_media": 0.6340559982781071,
+          "shrink": 0.084
         },
         {
           "fold": 5,
-          "test_start": "2022-12-20",
-          "test_end": "2024-04-10",
-          "r2_vs_media": 0.11805975120349277,
-          "r2_vs_har": 0.03337638630958539,
-          "har_r2_vs_media": 0.08760738274394086,
-          "shrink": 0.106
+          "test_start": "2022-12-28",
+          "test_end": "2024-04-18",
+          "r2_vs_media": 0.11447719121919764,
+          "r2_vs_har": 0.03154573999405763,
+          "har_r2_vs_media": 0.08563280131023554,
+          "shrink": 0.101
         },
         {
           "fold": 6,
-          "test_start": "2024-04-11",
-          "test_end": "2025-07-31",
-          "r2_vs_media": 0.3158960455517842,
-          "r2_vs_har": 0.041940344610735814,
-          "har_r2_vs_media": 0.285948478677707,
-          "shrink": 0.113
+          "test_start": "2024-04-19",
+          "test_end": "2025-08-11",
+          "r2_vs_media": 0.3241464159084847,
+          "r2_vs_har": 0.048272794189252566,
+          "har_r2_vs_media": 0.2898662768437137,
+          "shrink": 0.117
         },
         {
           "fold": 7,
-          "test_start": "2025-08-01",
-          "test_end": "2026-11-20",
-          "r2_vs_media": 0.3087786792702595,
-          "r2_vs_har": 0.18034050550146508,
-          "har_r2_vs_media": 0.15669698775022722,
-          "shrink": 0.49
+          "test_start": "2025-08-12",
+          "test_end": "2026-11-30",
+          "r2_vs_media": 0.30250438110954414,
+          "r2_vs_har": 0.16850652762486784,
+          "har_r2_vs_media": 0.16115322361090356,
+          "shrink": 0.471
         }
       ],
       "horizon": 5,
@@ -1140,58 +1140,58 @@
     "MSFT@h1": {
       "verdict": "GO",
       "metrics": {
-        "n": 4478,
-        "r2_vs_media": 0.339877,
-        "har_r2_vs_media": 0.323805,
-        "r2_vs_har": 0.023768,
-        "qlike": 0.531678,
-        "qlike_har": 0.551874,
-        "qlike_mejora": 0.036596,
-        "dm_stat": -3.893243,
-        "dm_pvalue": 9.9e-05,
+        "n": 4483,
+        "r2_vs_media": 0.340659,
+        "har_r2_vs_media": 0.324011,
+        "r2_vs_har": 0.024629,
+        "qlike": 0.528916,
+        "qlike_har": 0.551673,
+        "qlike_mejora": 0.041252,
+        "dm_stat": -3.981126,
+        "dm_pvalue": 6.9e-05,
         "mz": {
-          "alpha": 0.010046,
-          "beta": 1.004154,
-          "r2": 0.328673
+          "alpha": 0.006459,
+          "beta": 1.002832,
+          "r2": 0.329096
         },
         "mz_har": {
-          "alpha": -0.063473,
-          "beta": 0.967735,
-          "r2": 0.312658
+          "alpha": -0.065964,
+          "beta": 0.966478,
+          "r2": 0.312528
         },
-        "corr": 0.5733,
+        "corr": 0.573669,
         "folds_mejor_que_har": 0.875,
-        "shrink_medio": 0.7345
+        "shrink_medio": 0.737625
       },
       "checks": [
         {
           "check": "predice algo",
           "pass": true,
-          "detail": "R2 frente a la media = 0.340",
+          "detail": "R2 frente a la media = 0.341",
           "critical": true
         },
         {
           "check": "bate a HAR-RV",
           "pass": true,
-          "detail": "R2 frente a HAR = 0.024 (HAR da 0.324 sobre la media)",
+          "detail": "R2 frente a HAR = 0.025 (HAR da 0.324 sobre la media)",
           "critical": true
         },
         {
           "check": "la mejora no es ruido",
           "pass": true,
-          "detail": "Diebold-Mariano t=-3.89, p=0.0001",
+          "detail": "Diebold-Mariano t=-3.98, p=0.0001",
           "critical": true
         },
         {
           "check": "mejora también en QLIKE",
           "pass": true,
-          "detail": "QLIKE 0.5317 frente a 0.5519 de HAR",
+          "detail": "QLIKE 0.5289 frente a 0.5517 de HAR",
           "critical": true
         },
         {
           "check": "predicción bien escalada",
           "pass": true,
-          "detail": "Mincer-Zarnowitz beta = 1.004 (ideal 1.0)",
+          "detail": "Mincer-Zarnowitz beta = 1.003 (ideal 1.0)",
           "critical": false
         },
         {
@@ -1205,73 +1205,73 @@
         {
           "fold": 0,
           "test_start": "2009-02-09",
-          "test_end": "2011-04-27",
-          "r2_vs_media": 0.366421222458427,
-          "r2_vs_har": 0.005880019007894699,
-          "har_r2_vs_media": 0.362673731887696,
+          "test_end": "2011-04-28",
+          "r2_vs_media": 0.36243000068518594,
+          "r2_vs_har": 0.005624652260031282,
+          "har_r2_vs_media": 0.35882360643403655,
           "shrink": 1.0
         },
         {
           "fold": 1,
-          "test_start": "2011-04-28",
-          "test_end": "2013-07-18",
-          "r2_vs_media": 0.19792218479509616,
-          "r2_vs_har": 0.0027951170211351073,
-          "har_r2_vs_media": 0.19567399950055864,
-          "shrink": 0.928
+          "test_start": "2011-04-29",
+          "test_end": "2013-07-22",
+          "r2_vs_media": 0.20501535795611991,
+          "r2_vs_har": 0.012478856139980898,
+          "har_r2_vs_media": 0.1949694981350506,
+          "shrink": 0.847
         },
         {
           "fold": 2,
-          "test_start": "2013-07-19",
-          "test_end": "2015-10-06",
-          "r2_vs_media": 0.1355778510616119,
-          "r2_vs_har": -0.011176502160004764,
-          "har_r2_vs_media": 0.14513228195881756,
-          "shrink": 0.514
+          "test_start": "2013-07-23",
+          "test_end": "2015-10-09",
+          "r2_vs_media": 0.13472225782495806,
+          "r2_vs_har": -0.01504681468829494,
+          "har_r2_vs_media": 0.14754893108969036,
+          "shrink": 0.552
         },
         {
           "fold": 3,
-          "test_start": "2015-10-07",
-          "test_end": "2017-12-22",
-          "r2_vs_media": 0.4120988495761668,
-          "r2_vs_har": 0.012241046626790375,
-          "har_r2_vs_media": 0.4048131394647012,
-          "shrink": 0.202
+          "test_start": "2015-10-12",
+          "test_end": "2017-12-29",
+          "r2_vs_media": 0.41933298630848503,
+          "r2_vs_har": 0.011712204995127595,
+          "har_r2_vs_media": 0.41245149780621115,
+          "shrink": 0.177
         },
         {
           "fold": 4,
-          "test_start": "2017-12-26",
-          "test_end": "2020-03-17",
-          "r2_vs_media": 0.44789936242088235,
-          "r2_vs_har": 0.04873337512801945,
-          "har_r2_vs_media": 0.41961525492033513,
-          "shrink": 0.713
+          "test_start": "2018-01-02",
+          "test_end": "2020-03-24",
+          "r2_vs_media": 0.4664912364428845,
+          "r2_vs_har": 0.045348151945061144,
+          "har_r2_vs_media": 0.4411483467568662,
+          "shrink": 0.666
         },
         {
           "fold": 5,
-          "test_start": "2020-03-18",
-          "test_end": "2022-06-03",
-          "r2_vs_media": 0.4877510404879837,
-          "r2_vs_har": 0.03738797920992931,
-          "har_r2_vs_media": 0.46785522261441903,
-          "shrink": 0.519
+          "test_start": "2020-03-25",
+          "test_end": "2022-06-13",
+          "r2_vs_media": 0.46161598179248353,
+          "r2_vs_har": 0.04547487093629643,
+          "har_r2_vs_media": 0.4359666374256497,
+          "shrink": 0.659
         },
         {
           "fold": 6,
-          "test_start": "2022-06-06",
-          "test_end": "2024-08-26",
-          "r2_vs_media": 0.24277531327326451,
-          "r2_vs_har": 0.055154362140500846,
-          "har_r2_vs_media": 0.1985731251909143,
+          "test_start": "2022-06-14",
+          "test_end": "2024-09-05",
+          "r2_vs_media": 0.2345267150365925,
+          "r2_vs_har": 0.05024782276599293,
+          "har_r2_vs_media": 0.19402839676270167,
           "shrink": 1.0
         },
         {
           "fold": 7,
-          "test_start": "2024-08-27",
-          "test_end": "2026-11-25",
-          "r2_vs_media": 0.293872141551638,
-          "r2_vs_har": 0.036839225276721566,
-          "har_r2_vs_media": 0.26686397849700993,
+          "test_start": "2024-09-06",
+          "test_end": "2026-12-03",
+          "r2_vs_media": 0.30015135980708596,
+          "r2_vs_har": 0.04190564595119184,
+          "har_r2_vs_media": 0.2695410037274244,
           "shrink": 1.0
         }
       ],
@@ -1282,64 +1282,64 @@
     "MSFT@h5": {
       "verdict": "REVISAR",
       "metrics": {
-        "n": 4475,
-        "r2_vs_media": 0.393465,
-        "har_r2_vs_media": 0.388631,
-        "r2_vs_har": 0.007907,
-        "qlike": 0.266836,
-        "qlike_har": 0.273465,
-        "qlike_mejora": 0.024238,
-        "dm_stat": -0.884701,
-        "dm_pvalue": 0.376318,
+        "n": 4480,
+        "r2_vs_media": 0.394666,
+        "har_r2_vs_media": 0.388883,
+        "r2_vs_har": 0.009463,
+        "qlike": 0.265059,
+        "qlike_har": 0.27332,
+        "qlike_mejora": 0.030224,
+        "dm_stat": -1.033839,
+        "dm_pvalue": 0.301212,
         "mz": {
-          "alpha": -0.093973,
-          "beta": 0.952653,
-          "r2": 0.378832
+          "alpha": -0.096304,
+          "beta": 0.951951,
+          "r2": 0.379768
         },
         "mz_har": {
-          "alpha": -0.165431,
-          "beta": 0.908453,
-          "r2": 0.376384
+          "alpha": -0.170049,
+          "beta": 0.906012,
+          "r2": 0.376419
         },
-        "corr": 0.615493,
-        "folds_mejor_que_har": 0.75,
-        "shrink_medio": 0.166875
+        "corr": 0.616254,
+        "folds_mejor_que_har": 0.625,
+        "shrink_medio": 0.18425
       },
       "checks": [
         {
           "check": "predice algo",
           "pass": true,
-          "detail": "R2 frente a la media = 0.393",
+          "detail": "R2 frente a la media = 0.395",
           "critical": true
         },
         {
           "check": "bate a HAR-RV",
           "pass": true,
-          "detail": "R2 frente a HAR = 0.008 (HAR da 0.389 sobre la media)",
+          "detail": "R2 frente a HAR = 0.009 (HAR da 0.389 sobre la media)",
           "critical": true
         },
         {
           "check": "la mejora no es ruido",
           "pass": false,
-          "detail": "Diebold-Mariano t=-0.88, p=0.3763",
+          "detail": "Diebold-Mariano t=-1.03, p=0.3012",
           "critical": true
         },
         {
           "check": "mejora también en QLIKE",
           "pass": true,
-          "detail": "QLIKE 0.2668 frente a 0.2735 de HAR",
+          "detail": "QLIKE 0.2651 frente a 0.2733 de HAR",
           "critical": true
         },
         {
           "check": "predicción bien escalada",
           "pass": true,
-          "detail": "Mincer-Zarnowitz beta = 0.953 (ideal 1.0)",
+          "detail": "Mincer-Zarnowitz beta = 0.952 (ideal 1.0)",
           "critical": false
         },
         {
           "check": "consistente entre folds",
           "pass": true,
-          "detail": "75% de folds por encima de HAR",
+          "detail": "62% de folds por encima de HAR",
           "critical": true
         }
       ],
@@ -1347,74 +1347,74 @@
         {
           "fold": 0,
           "test_start": "2009-02-09",
-          "test_end": "2011-04-27",
-          "r2_vs_media": 0.4851353390319696,
-          "r2_vs_har": 0.0005039907493802342,
-          "har_r2_vs_media": 0.48487572116065336,
-          "shrink": 0.134
+          "test_end": "2011-04-28",
+          "r2_vs_media": 0.473798061319026,
+          "r2_vs_har": -0.01971471034888861,
+          "har_r2_vs_media": 0.4839714153962361,
+          "shrink": 0.17
         },
         {
           "fold": 1,
-          "test_start": "2011-04-28",
-          "test_end": "2013-07-18",
-          "r2_vs_media": 0.26498903838429344,
-          "r2_vs_har": -0.0324573952828382,
-          "har_r2_vs_media": 0.2880956008704332,
-          "shrink": 0.173
+          "test_start": "2011-04-29",
+          "test_end": "2013-07-22",
+          "r2_vs_media": 0.26345995704094105,
+          "r2_vs_har": -0.02158199739757083,
+          "har_r2_vs_media": 0.2790201424502802,
+          "shrink": 0.168
         },
         {
           "fold": 2,
-          "test_start": "2013-07-19",
-          "test_end": "2015-10-06",
-          "r2_vs_media": 0.10546915127801382,
-          "r2_vs_har": 0.018235025900081858,
-          "har_r2_vs_media": 0.08885438743412921,
-          "shrink": 0.087
+          "test_start": "2013-07-23",
+          "test_end": "2015-10-09",
+          "r2_vs_media": 0.10695736807064293,
+          "r2_vs_har": 0.019050305230063458,
+          "har_r2_vs_media": 0.08961424149400077,
+          "shrink": 0.086
         },
         {
           "fold": 3,
-          "test_start": "2015-10-07",
-          "test_end": "2017-12-22",
-          "r2_vs_media": 0.43964104101960333,
-          "r2_vs_har": 0.01625540465612796,
-          "har_r2_vs_media": 0.4303816644761125,
-          "shrink": 0.175
+          "test_start": "2015-10-12",
+          "test_end": "2017-12-29",
+          "r2_vs_media": 0.44937912681074565,
+          "r2_vs_har": 0.012675158568127287,
+          "har_r2_vs_media": 0.4423103217065685,
+          "shrink": 0.172
         },
         {
           "fold": 4,
-          "test_start": "2017-12-26",
-          "test_end": "2020-03-17",
-          "r2_vs_media": 0.4246938742474964,
-          "r2_vs_har": -0.030471118166699673,
-          "har_r2_vs_media": 0.4417057250706602,
-          "shrink": 0.136
+          "test_start": "2018-01-02",
+          "test_end": "2020-03-24",
+          "r2_vs_media": 0.4516532407880506,
+          "r2_vs_har": -0.02605061038426615,
+          "har_r2_vs_media": 0.4655753296549494,
+          "shrink": 0.12
         },
         {
           "fold": 5,
-          "test_start": "2020-03-18",
-          "test_end": "2022-06-03",
-          "r2_vs_media": 0.5680303031793501,
-          "r2_vs_har": 0.020935160026917754,
-          "har_r2_vs_media": 0.5587935760898879,
-          "shrink": 0.113
+          "test_start": "2020-03-25",
+          "test_end": "2022-06-13",
+          "r2_vs_media": 0.5410106784529595,
+          "r2_vs_har": 0.018014953414106638,
+          "har_r2_vs_media": 0.5325903147478396,
+          "shrink": 0.112
         },
         {
           "fold": 6,
-          "test_start": "2022-06-06",
-          "test_end": "2024-08-26",
-          "r2_vs_media": 0.32451151967779734,
-          "r2_vs_har": 0.022640548623034884,
-          "har_r2_vs_media": 0.30886381732889345,
-          "shrink": 0.153
+          "test_start": "2022-06-14",
+          "test_end": "2024-09-05",
+          "r2_vs_media": 0.3212232999446616,
+          "r2_vs_har": 0.03876128937138246,
+          "har_r2_vs_media": 0.29385209672689794,
+          "shrink": 0.264
         },
         {
           "fold": 7,
-          "test_start": "2024-08-27",
-          "test_end": "2026-11-20",
-          "r2_vs_media": 0.35994567605581007,
-          "r2_vs_har": 0.045440577553007566,
-          "har_r2_vs_media": 0.32947671051905336,
-          "shrink": 0.364
+          "test_start": "2024-09-06",
+          "test_end": "2026-11-30",
+          "r2_vs_media": 0.36588864196990023,
+          "r2_vs_har": 0.0530513834192311,
+          "har_r2_vs_media": 0.33036349921525654,
+          "shrink": 0.382
         }
       ],
       "horizon": 5,
@@ -1424,52 +1424,52 @@
     "NVDA@h1": {
       "verdict": "GO",
       "metrics": {
-        "n": 4478,
-        "r2_vs_media": 0.434398,
-        "har_r2_vs_media": 0.423273,
-        "r2_vs_har": 0.01929,
-        "qlike": 0.503365,
-        "qlike_har": 0.529292,
-        "qlike_mejora": 0.048985,
-        "dm_stat": -3.576697,
-        "dm_pvalue": 0.000348,
+        "n": 4483,
+        "r2_vs_media": 0.435974,
+        "har_r2_vs_media": 0.423567,
+        "r2_vs_har": 0.021523,
+        "qlike": 0.500121,
+        "qlike_har": 0.529038,
+        "qlike_mejora": 0.054659,
+        "dm_stat": -4.023352,
+        "dm_pvalue": 5.7e-05,
         "mz": {
-          "alpha": 0.044345,
-          "beta": 1.047938,
-          "r2": 0.382052
+          "alpha": 0.043872,
+          "beta": 1.048376,
+          "r2": 0.38407
         },
         "mz_har": {
-          "alpha": -0.01624,
-          "beta": 0.99465,
-          "r2": 0.367739
+          "alpha": -0.017917,
+          "beta": 0.993467,
+          "r2": 0.368192
         },
-        "corr": 0.618104,
+        "corr": 0.619734,
         "folds_mejor_que_har": 0.75,
-        "shrink_medio": 0.73975
+        "shrink_medio": 0.750125
       },
       "checks": [
         {
           "check": "predice algo",
           "pass": true,
-          "detail": "R2 frente a la media = 0.434",
+          "detail": "R2 frente a la media = 0.436",
           "critical": true
         },
         {
           "check": "bate a HAR-RV",
           "pass": true,
-          "detail": "R2 frente a HAR = 0.019 (HAR da 0.423 sobre la media)",
+          "detail": "R2 frente a HAR = 0.022 (HAR da 0.424 sobre la media)",
           "critical": true
         },
         {
           "check": "la mejora no es ruido",
           "pass": true,
-          "detail": "Diebold-Mariano t=-3.58, p=0.0003",
+          "detail": "Diebold-Mariano t=-4.02, p=0.0001",
           "critical": true
         },
         {
           "check": "mejora también en QLIKE",
           "pass": true,
-          "detail": "QLIKE 0.5034 frente a 0.5293 de HAR",
+          "detail": "QLIKE 0.5001 frente a 0.5290 de HAR",
           "critical": true
         },
         {
@@ -1489,74 +1489,74 @@
         {
           "fold": 0,
           "test_start": "2009-02-09",
-          "test_end": "2011-04-27",
-          "r2_vs_media": 0.21799376793884762,
-          "r2_vs_har": -0.0010420931271610812,
-          "har_r2_vs_media": 0.21880784291673616,
+          "test_end": "2011-04-28",
+          "r2_vs_media": 0.217953092575075,
+          "r2_vs_har": -0.0008306727697640071,
+          "har_r2_vs_media": 0.21860217846777474,
           "shrink": 1.0
         },
         {
           "fold": 1,
-          "test_start": "2011-04-28",
-          "test_end": "2013-07-18",
-          "r2_vs_media": 0.5264497111934703,
-          "r2_vs_har": 0.005273035341920029,
-          "har_r2_vs_media": 0.5239394269669724,
-          "shrink": 0.284
+          "test_start": "2011-04-29",
+          "test_end": "2013-07-22",
+          "r2_vs_media": 0.5271453256581067,
+          "r2_vs_har": 0.0038968798202398958,
+          "har_r2_vs_media": 0.5252954591121446,
+          "shrink": 0.186
         },
         {
           "fold": 2,
-          "test_start": "2013-07-19",
-          "test_end": "2015-10-06",
-          "r2_vs_media": 0.659283958707195,
-          "r2_vs_har": -0.010545513981170984,
-          "har_r2_vs_media": 0.6628394895836889,
+          "test_start": "2013-07-23",
+          "test_end": "2015-10-09",
+          "r2_vs_media": 0.6600131041804951,
+          "r2_vs_har": -0.006466319464264014,
+          "har_r2_vs_media": 0.6621974434271403,
           "shrink": 1.0
         },
         {
           "fold": 3,
-          "test_start": "2015-10-07",
-          "test_end": "2017-12-22",
-          "r2_vs_media": 0.30339148572646835,
-          "r2_vs_har": 0.007280225232744408,
-          "har_r2_vs_media": 0.29828282665483075,
-          "shrink": 0.314
+          "test_start": "2015-10-12",
+          "test_end": "2017-12-29",
+          "r2_vs_media": 0.3035306981981273,
+          "r2_vs_har": 0.007123394258822691,
+          "har_r2_vs_media": 0.2985338784551561,
+          "shrink": 0.384
         },
         {
           "fold": 4,
-          "test_start": "2017-12-26",
-          "test_end": "2020-03-17",
-          "r2_vs_media": 0.3746258767864905,
-          "r2_vs_har": 0.02836124343441837,
-          "har_r2_vs_media": 0.35637178016241544,
-          "shrink": 0.549
+          "test_start": "2018-01-02",
+          "test_end": "2020-03-24",
+          "r2_vs_media": 0.4034516778314877,
+          "r2_vs_har": 0.040719881518871404,
+          "har_r2_vs_media": 0.3781291713696161,
+          "shrink": 0.595
         },
         {
           "fold": 5,
-          "test_start": "2020-03-18",
-          "test_end": "2022-06-03",
-          "r2_vs_media": 0.46240715486530737,
-          "r2_vs_har": 0.04709851670603926,
-          "har_r2_vs_media": 0.43583586072680025,
-          "shrink": 0.802
+          "test_start": "2020-03-25",
+          "test_end": "2022-06-13",
+          "r2_vs_media": 0.4406055879335423,
+          "r2_vs_har": 0.041989063642903335,
+          "har_r2_vs_media": 0.4160876553313745,
+          "shrink": 0.937
         },
         {
           "fold": 6,
-          "test_start": "2022-06-06",
-          "test_end": "2024-08-26",
-          "r2_vs_media": 0.32310313890085385,
-          "r2_vs_har": 0.036283077126616936,
-          "har_r2_vs_media": 0.2976185796541424,
-          "shrink": 0.969
+          "test_start": "2022-06-14",
+          "test_end": "2024-09-05",
+          "r2_vs_media": 0.3339204986758093,
+          "r2_vs_har": 0.04155023663835,
+          "har_r2_vs_media": 0.30504495197745674,
+          "shrink": 0.937
         },
         {
           "fold": 7,
-          "test_start": "2024-08-27",
-          "test_end": "2026-11-25",
-          "r2_vs_media": 0.3122472006975373,
-          "r2_vs_har": 0.043809480395464284,
-          "har_r2_vs_media": 0.28073664693213474,
-          "shrink": 1.0
+          "test_start": "2024-09-06",
+          "test_end": "2026-12-03",
+          "r2_vs_media": 0.3071160046351935,
+          "r2_vs_har": 0.04479365783574829,
+          "har_r2_vs_media": 0.2746237490478657,
+          "shrink": 0.962
         }
       ],
       "horizon": 1,
@@ -1566,64 +1566,64 @@
     "NVDA@h5": {
       "verdict": "NO-GO",
       "metrics": {
-        "n": 4475,
-        "r2_vs_media": 0.50778,
-        "har_r2_vs_media": 0.515179,
-        "r2_vs_har": -0.015261,
-        "qlike": 0.273126,
-        "qlike_har": 0.278273,
-        "qlike_mejora": 0.018496,
-        "dm_stat": 1.373146,
-        "dm_pvalue": 0.169707,
+        "n": 4480,
+        "r2_vs_media": 0.509121,
+        "har_r2_vs_media": 0.515383,
+        "r2_vs_har": -0.012921,
+        "qlike": 0.272701,
+        "qlike_har": 0.278047,
+        "qlike_mejora": 0.019227,
+        "dm_stat": 1.241228,
+        "dm_pvalue": 0.214522,
         "mz": {
-          "alpha": -0.012106,
-          "beta": 1.012308,
-          "r2": 0.439431
+          "alpha": -0.019114,
+          "beta": 1.006221,
+          "r2": 0.440962
         },
         "mz_har": {
-          "alpha": -0.076009,
-          "beta": 0.948311,
-          "r2": 0.445694
+          "alpha": -0.079995,
+          "beta": 0.945156,
+          "r2": 0.446321
         },
-        "corr": 0.662896,
-        "folds_mejor_que_har": 0.5,
-        "shrink_medio": 0.1665
+        "corr": 0.66405,
+        "folds_mejor_que_har": 0.625,
+        "shrink_medio": 0.15425
       },
       "checks": [
         {
           "check": "predice algo",
           "pass": true,
-          "detail": "R2 frente a la media = 0.508",
+          "detail": "R2 frente a la media = 0.509",
           "critical": true
         },
         {
           "check": "bate a HAR-RV",
           "pass": false,
-          "detail": "R2 frente a HAR = -0.015 (HAR da 0.515 sobre la media)",
+          "detail": "R2 frente a HAR = -0.013 (HAR da 0.515 sobre la media)",
           "critical": true
         },
         {
           "check": "la mejora no es ruido",
           "pass": false,
-          "detail": "Diebold-Mariano t=1.37, p=0.1697",
+          "detail": "Diebold-Mariano t=1.24, p=0.2145",
           "critical": true
         },
         {
           "check": "mejora también en QLIKE",
           "pass": true,
-          "detail": "QLIKE 0.2731 frente a 0.2783 de HAR",
+          "detail": "QLIKE 0.2727 frente a 0.2780 de HAR",
           "critical": true
         },
         {
           "check": "predicción bien escalada",
           "pass": true,
-          "detail": "Mincer-Zarnowitz beta = 1.012 (ideal 1.0)",
+          "detail": "Mincer-Zarnowitz beta = 1.006 (ideal 1.0)",
           "critical": false
         },
         {
           "check": "consistente entre folds",
-          "pass": false,
-          "detail": "50% de folds por encima de HAR",
+          "pass": true,
+          "detail": "62% de folds por encima de HAR",
           "critical": true
         }
       ],
@@ -1631,74 +1631,74 @@
         {
           "fold": 0,
           "test_start": "2009-02-09",
-          "test_end": "2011-04-27",
-          "r2_vs_media": 0.33371236327300136,
+          "test_end": "2011-04-28",
+          "r2_vs_media": 0.33357408871107386,
           "r2_vs_har": 0.0,
-          "har_r2_vs_media": 0.33371236327300136,
+          "har_r2_vs_media": 0.33357408871107386,
           "shrink": 0.0
         },
         {
           "fold": 1,
-          "test_start": "2011-04-28",
-          "test_end": "2013-07-18",
-          "r2_vs_media": 0.6916828684037528,
-          "r2_vs_har": 0.030074927450128186,
-          "har_r2_vs_media": 0.6821227326501614,
-          "shrink": 0.077
+          "test_start": "2011-04-29",
+          "test_end": "2013-07-22",
+          "r2_vs_media": 0.6954781347791994,
+          "r2_vs_har": 0.033981824078189615,
+          "har_r2_vs_media": 0.6847659052271822,
+          "shrink": 0.081
         },
         {
           "fold": 2,
-          "test_start": "2013-07-19",
-          "test_end": "2015-10-06",
-          "r2_vs_media": 0.7076090835885174,
-          "r2_vs_har": -0.2118902608448161,
-          "har_r2_vs_media": 0.7587315239189601,
-          "shrink": 0.375
+          "test_start": "2013-07-23",
+          "test_end": "2015-10-09",
+          "r2_vs_media": 0.7101139545641928,
+          "r2_vs_har": -0.1965647742324672,
+          "har_r2_vs_media": 0.7577347656571675,
+          "shrink": 0.381
         },
         {
           "fold": 3,
-          "test_start": "2015-10-07",
-          "test_end": "2017-12-22",
-          "r2_vs_media": 0.24179348348434804,
+          "test_start": "2015-10-12",
+          "test_end": "2017-12-29",
+          "r2_vs_media": 0.23839418745009522,
           "r2_vs_har": 0.0,
-          "har_r2_vs_media": 0.24179348348434804,
+          "har_r2_vs_media": 0.23839418745009522,
           "shrink": 0.0
         },
         {
           "fold": 4,
-          "test_start": "2017-12-26",
-          "test_end": "2020-03-17",
-          "r2_vs_media": 0.37686334568196533,
-          "r2_vs_har": -0.0015583738078113196,
-          "har_r2_vs_media": 0.37783291457197865,
-          "shrink": 0.253
+          "test_start": "2018-01-02",
+          "test_end": "2020-03-24",
+          "r2_vs_media": 0.39980189317140913,
+          "r2_vs_har": 0.004999447481204289,
+          "har_r2_vs_media": 0.3967861572446181,
+          "shrink": 0.23
         },
         {
           "fold": 5,
-          "test_start": "2020-03-18",
-          "test_end": "2022-06-03",
-          "r2_vs_media": 0.4887621646158319,
-          "r2_vs_har": 0.033115810002298796,
-          "har_r2_vs_media": 0.47125225474481736,
-          "shrink": 0.175
+          "test_start": "2020-03-25",
+          "test_end": "2022-06-13",
+          "r2_vs_media": 0.47184569261981757,
+          "r2_vs_har": 0.023681963803195316,
+          "har_r2_vs_media": 0.4590345688607991,
+          "shrink": 0.108
         },
         {
           "fold": 6,
-          "test_start": "2022-06-06",
-          "test_end": "2024-08-26",
-          "r2_vs_media": 0.44495943587043585,
-          "r2_vs_har": 0.03199804914884863,
-          "har_r2_vs_media": 0.42661214304214545,
-          "shrink": 0.183
+          "test_start": "2022-06-14",
+          "test_end": "2024-09-05",
+          "r2_vs_media": 0.4477233878272836,
+          "r2_vs_har": 0.02551406041038129,
+          "har_r2_vs_media": 0.43326364215650526,
+          "shrink": 0.191
         },
         {
           "fold": 7,
-          "test_start": "2024-08-27",
-          "test_end": "2026-11-20",
-          "r2_vs_media": 0.35615041270263303,
-          "r2_vs_har": 0.024772551662471942,
-          "har_r2_vs_media": 0.33979546166903074,
-          "shrink": 0.269
+          "test_start": "2024-09-06",
+          "test_end": "2026-11-30",
+          "r2_vs_media": 0.3494376367054641,
+          "r2_vs_har": 0.029496832702820885,
+          "har_r2_vs_media": 0.3296648736280464,
+          "shrink": 0.243
         }
       ],
       "horizon": 5,
@@ -1706,60 +1706,60 @@
       "ticker": "NVDA"
     },
     "QQQ@h1": {
-      "verdict": "REVISAR",
+      "verdict": "GO",
       "metrics": {
-        "n": 4478,
-        "r2_vs_media": 0.480338,
-        "har_r2_vs_media": 0.453801,
-        "r2_vs_har": 0.048586,
-        "qlike": 0.446055,
-        "qlike_har": 0.520944,
-        "qlike_mejora": 0.143755,
-        "dm_stat": -1.902477,
-        "dm_pvalue": 0.057109,
+        "n": 4483,
+        "r2_vs_media": 0.481718,
+        "har_r2_vs_media": 0.453118,
+        "r2_vs_har": 0.052297,
+        "qlike": 0.44212,
+        "qlike_har": 0.521028,
+        "qlike_mejora": 0.151446,
+        "dm_stat": -2.024769,
+        "dm_pvalue": 0.042891,
         "mz": {
-          "alpha": -0.111817,
-          "beta": 0.963565,
-          "r2": 0.460176
+          "alpha": -0.120447,
+          "beta": 0.960394,
+          "r2": 0.461948
         },
         "mz_har": {
-          "alpha": -0.028803,
-          "beta": 0.988973,
-          "r2": 0.428895
+          "alpha": -0.034824,
+          "beta": 0.986386,
+          "r2": 0.428073
         },
-        "corr": 0.678363,
+        "corr": 0.679667,
         "folds_mejor_que_har": 0.875,
-        "shrink_medio": 0.923875
+        "shrink_medio": 0.947375
       },
       "checks": [
         {
           "check": "predice algo",
           "pass": true,
-          "detail": "R2 frente a la media = 0.480",
+          "detail": "R2 frente a la media = 0.482",
           "critical": true
         },
         {
           "check": "bate a HAR-RV",
           "pass": true,
-          "detail": "R2 frente a HAR = 0.049 (HAR da 0.454 sobre la media)",
+          "detail": "R2 frente a HAR = 0.052 (HAR da 0.453 sobre la media)",
           "critical": true
         },
         {
           "check": "la mejora no es ruido",
-          "pass": false,
-          "detail": "Diebold-Mariano t=-1.90, p=0.0571",
+          "pass": true,
+          "detail": "Diebold-Mariano t=-2.02, p=0.0429",
           "critical": true
         },
         {
           "check": "mejora también en QLIKE",
           "pass": true,
-          "detail": "QLIKE 0.4461 frente a 0.5209 de HAR",
+          "detail": "QLIKE 0.4421 frente a 0.5210 de HAR",
           "critical": true
         },
         {
           "check": "predicción bien escalada",
           "pass": true,
-          "detail": "Mincer-Zarnowitz beta = 0.964 (ideal 1.0)",
+          "detail": "Mincer-Zarnowitz beta = 0.960 (ideal 1.0)",
           "critical": false
         },
         {
@@ -1773,74 +1773,74 @@
         {
           "fold": 0,
           "test_start": "2009-02-09",
-          "test_end": "2011-04-27",
-          "r2_vs_media": -0.025430513240240593,
-          "r2_vs_har": -0.614495971518525,
-          "har_r2_vs_media": 0.36486028374802015,
-          "shrink": 0.855
+          "test_end": "2011-04-28",
+          "r2_vs_media": -0.027127977183688534,
+          "r2_vs_har": -0.6238604540489199,
+          "har_r2_vs_media": 0.3674776828127957,
+          "shrink": 0.852
         },
         {
           "fold": 1,
-          "test_start": "2011-04-28",
-          "test_end": "2013-07-18",
-          "r2_vs_media": 0.4934112973161282,
-          "r2_vs_har": 0.11375241391749535,
-          "har_r2_vs_media": 0.42838918758227085,
+          "test_start": "2011-04-29",
+          "test_end": "2013-07-22",
+          "r2_vs_media": 0.49655348567078783,
+          "r2_vs_har": 0.12001593748140171,
+          "har_r2_vs_media": 0.42789132693119436,
           "shrink": 1.0
         },
         {
           "fold": 2,
-          "test_start": "2013-07-19",
-          "test_end": "2015-10-06",
-          "r2_vs_media": 0.5497069843318672,
-          "r2_vs_har": 0.16412892700576087,
-          "har_r2_vs_media": 0.46128891139263495,
-          "shrink": 0.836
+          "test_start": "2013-07-23",
+          "test_end": "2015-10-09",
+          "r2_vs_media": 0.5549325934451594,
+          "r2_vs_har": 0.18176577696787033,
+          "har_r2_vs_media": 0.45606356465321785,
+          "shrink": 0.952
         },
         {
           "fold": 3,
-          "test_start": "2015-10-07",
-          "test_end": "2017-12-22",
-          "r2_vs_media": 0.6000882848080049,
-          "r2_vs_har": 0.10478640060412725,
-          "har_r2_vs_media": 0.5532778819916586,
-          "shrink": 0.93
+          "test_start": "2015-10-12",
+          "test_end": "2017-12-29",
+          "r2_vs_media": 0.6025616379323923,
+          "r2_vs_har": 0.10522181513726003,
+          "har_r2_vs_media": 0.5558247074065901,
+          "shrink": 0.988
         },
         {
           "fold": 4,
-          "test_start": "2017-12-26",
-          "test_end": "2020-03-17",
-          "r2_vs_media": 0.5406002883129053,
-          "r2_vs_har": 0.1530318749298436,
-          "har_r2_vs_media": 0.45759504036938636,
-          "shrink": 0.939
+          "test_start": "2018-01-02",
+          "test_end": "2020-03-24",
+          "r2_vs_media": 0.5641953584177557,
+          "r2_vs_har": 0.156227169955789,
+          "har_r2_vs_media": 0.4835047704019937,
+          "shrink": 0.978
         },
         {
           "fold": 5,
-          "test_start": "2020-03-18",
-          "test_end": "2022-06-03",
-          "r2_vs_media": 0.6200375544401677,
-          "r2_vs_har": 0.11500057914353623,
-          "har_r2_vs_media": 0.570663622364723,
-          "shrink": 0.99
+          "test_start": "2020-03-25",
+          "test_end": "2022-06-13",
+          "r2_vs_media": 0.6071020825902484,
+          "r2_vs_har": 0.11917513226994791,
+          "har_r2_vs_media": 0.5539432050524672,
+          "shrink": 0.962
         },
         {
           "fold": 6,
-          "test_start": "2022-06-06",
-          "test_end": "2024-08-26",
-          "r2_vs_media": 0.41588970305175477,
-          "r2_vs_har": 0.10070032281765362,
-          "har_r2_vs_media": 0.3504831461984299,
-          "shrink": 0.982
+          "test_start": "2022-06-14",
+          "test_end": "2024-09-05",
+          "r2_vs_media": 0.4096643984000117,
+          "r2_vs_har": 0.10355243498987099,
+          "har_r2_vs_media": 0.34147224596084647,
+          "shrink": 1.0
         },
         {
           "fold": 7,
-          "test_start": "2024-08-27",
-          "test_end": "2026-11-25",
-          "r2_vs_media": 0.4365857298076178,
-          "r2_vs_har": 0.17676503239470553,
-          "har_r2_vs_media": 0.31560940392109893,
-          "shrink": 0.859
+          "test_start": "2024-09-06",
+          "test_end": "2026-12-03",
+          "r2_vs_media": 0.43133053262541676,
+          "r2_vs_har": 0.17932539136882442,
+          "har_r2_vs_media": 0.3070707179267046,
+          "shrink": 0.847
         }
       ],
       "horizon": 1,
@@ -1850,28 +1850,28 @@
     "QQQ@h5": {
       "verdict": "GO",
       "metrics": {
-        "n": 4475,
-        "r2_vs_media": 0.584799,
-        "har_r2_vs_media": 0.561222,
-        "r2_vs_har": 0.053734,
-        "qlike": 0.273071,
-        "qlike_har": 0.289568,
-        "qlike_mejora": 0.056969,
-        "dm_stat": -4.650754,
+        "n": 4480,
+        "r2_vs_media": 0.584864,
+        "har_r2_vs_media": 0.560885,
+        "r2_vs_har": 0.054608,
+        "qlike": 0.273227,
+        "qlike_har": 0.289635,
+        "qlike_mejora": 0.05665,
+        "dm_stat": -4.641332,
         "dm_pvalue": 3e-06,
         "mz": {
-          "alpha": 0.041848,
-          "beta": 1.022731,
-          "r2": 0.557171
+          "alpha": 0.028587,
+          "beta": 1.01647,
+          "r2": 0.557001
         },
         "mz_har": {
-          "alpha": -0.101798,
-          "beta": 0.952794,
-          "r2": 0.532871
+          "alpha": -0.108782,
+          "beta": 0.94956,
+          "r2": 0.532592
         },
-        "corr": 0.746439,
+        "corr": 0.746325,
         "folds_mejor_que_har": 0.875,
-        "shrink_medio": 0.3025
+        "shrink_medio": 0.300875
       },
       "checks": [
         {
@@ -1883,25 +1883,25 @@
         {
           "check": "bate a HAR-RV",
           "pass": true,
-          "detail": "R2 frente a HAR = 0.054 (HAR da 0.561 sobre la media)",
+          "detail": "R2 frente a HAR = 0.055 (HAR da 0.561 sobre la media)",
           "critical": true
         },
         {
           "check": "la mejora no es ruido",
           "pass": true,
-          "detail": "Diebold-Mariano t=-4.65, p=0.0000",
+          "detail": "Diebold-Mariano t=-4.64, p=0.0000",
           "critical": true
         },
         {
           "check": "mejora también en QLIKE",
           "pass": true,
-          "detail": "QLIKE 0.2731 frente a 0.2896 de HAR",
+          "detail": "QLIKE 0.2732 frente a 0.2896 de HAR",
           "critical": true
         },
         {
           "check": "predicción bien escalada",
           "pass": true,
-          "detail": "Mincer-Zarnowitz beta = 1.023 (ideal 1.0)",
+          "detail": "Mincer-Zarnowitz beta = 1.016 (ideal 1.0)",
           "critical": false
         },
         {
@@ -1915,74 +1915,74 @@
         {
           "fold": 0,
           "test_start": "2009-02-09",
-          "test_end": "2011-04-27",
-          "r2_vs_media": 0.48537978610134147,
+          "test_end": "2011-04-28",
+          "r2_vs_media": 0.48650953952285036,
           "r2_vs_har": 0.0,
-          "har_r2_vs_media": 0.48537978610134147,
+          "har_r2_vs_media": 0.48650953952285036,
           "shrink": 0.0
         },
         {
           "fold": 1,
-          "test_start": "2011-04-28",
-          "test_end": "2013-07-18",
-          "r2_vs_media": 0.6595993325466054,
-          "r2_vs_har": 0.125851608507349,
-          "har_r2_vs_media": 0.6105916675404004,
-          "shrink": 0.443
+          "test_start": "2011-04-29",
+          "test_end": "2013-07-22",
+          "r2_vs_media": 0.6513201588318227,
+          "r2_vs_har": 0.10518339557096379,
+          "har_r2_vs_media": 0.6103337382852181,
+          "shrink": 0.437
         },
         {
           "fold": 2,
-          "test_start": "2013-07-19",
-          "test_end": "2015-10-06",
-          "r2_vs_media": 0.5549245334800759,
-          "r2_vs_har": 0.022732648657051824,
-          "har_r2_vs_media": 0.5445714359450284,
-          "shrink": 0.313
+          "test_start": "2013-07-23",
+          "test_end": "2015-10-09",
+          "r2_vs_media": 0.5530019630214498,
+          "r2_vs_har": 0.028616782824525955,
+          "har_r2_vs_media": 0.5398334775864231,
+          "shrink": 0.328
         },
         {
           "fold": 3,
-          "test_start": "2015-10-07",
-          "test_end": "2017-12-22",
-          "r2_vs_media": 0.6425975974390588,
-          "r2_vs_har": 0.016251192704150652,
-          "har_r2_vs_media": 0.6366934323982796,
-          "shrink": 0.231
+          "test_start": "2015-10-12",
+          "test_end": "2017-12-29",
+          "r2_vs_media": 0.6454168461983707,
+          "r2_vs_har": 0.01716593128748467,
+          "har_r2_vs_media": 0.6392237865073978,
+          "shrink": 0.241
         },
         {
           "fold": 4,
-          "test_start": "2017-12-26",
-          "test_end": "2020-03-17",
-          "r2_vs_media": 0.4981095797495396,
-          "r2_vs_har": 0.021459337515521315,
-          "har_r2_vs_media": 0.4871031532034866,
-          "shrink": 0.147
+          "test_start": "2018-01-02",
+          "test_end": "2020-03-24",
+          "r2_vs_media": 0.5231741151803777,
+          "r2_vs_har": 0.0203566994353106,
+          "har_r2_vs_media": 0.5132658136438348,
+          "shrink": 0.134
         },
         {
           "fold": 5,
-          "test_start": "2020-03-18",
-          "test_end": "2022-06-03",
-          "r2_vs_media": 0.6831186258321349,
-          "r2_vs_har": 0.04935732267019344,
-          "har_r2_vs_media": 0.6666661599309522,
-          "shrink": 0.281
+          "test_start": "2020-03-25",
+          "test_end": "2022-06-13",
+          "r2_vs_media": 0.6730569231965515,
+          "r2_vs_har": 0.04790046780251278,
+          "har_r2_vs_media": 0.6566083001334435,
+          "shrink": 0.268
         },
         {
           "fold": 6,
-          "test_start": "2022-06-06",
-          "test_end": "2024-08-26",
-          "r2_vs_media": 0.6538894194015292,
-          "r2_vs_har": 0.14547446178781676,
-          "har_r2_vs_media": 0.594967540323494,
-          "shrink": 0.506
+          "test_start": "2022-06-14",
+          "test_end": "2024-09-05",
+          "r2_vs_media": 0.6435613852747775,
+          "r2_vs_har": 0.14933943870017696,
+          "har_r2_vs_media": 0.5809860819448611,
+          "shrink": 0.499
         },
         {
           "fold": 7,
-          "test_start": "2024-08-27",
-          "test_end": "2026-11-20",
-          "r2_vs_media": 0.45638467902493807,
-          "r2_vs_har": 0.11880635655113514,
-          "har_r2_vs_media": 0.38309209897675844,
-          "shrink": 0.499
+          "test_start": "2024-09-06",
+          "test_end": "2026-11-30",
+          "r2_vs_media": 0.4579008401251332,
+          "r2_vs_har": 0.13057000928883244,
+          "har_r2_vs_media": 0.37648900352350856,
+          "shrink": 0.5
         }
       ],
       "horizon": 5,
@@ -1992,58 +1992,58 @@
     "SPY@h1": {
       "verdict": "GO",
       "metrics": {
-        "n": 4478,
-        "r2_vs_media": 0.561909,
-        "har_r2_vs_media": 0.488344,
-        "r2_vs_har": 0.143779,
-        "qlike": 0.490062,
-        "qlike_har": 0.555056,
-        "qlike_mejora": 0.117095,
-        "dm_stat": -11.4617,
+        "n": 4483,
+        "r2_vs_media": 0.559939,
+        "har_r2_vs_media": 0.487192,
+        "r2_vs_har": 0.14186,
+        "qlike": 0.492497,
+        "qlike_har": 0.555266,
+        "qlike_mejora": 0.113044,
+        "dm_stat": -11.230096,
         "dm_pvalue": 0.0,
         "mz": {
-          "alpha": 0.144562,
-          "beta": 1.052997,
-          "r2": 0.542992
+          "alpha": 0.13584,
+          "beta": 1.049949,
+          "r2": 0.540807
         },
         "mz_har": {
-          "alpha": -0.075731,
-          "beta": 0.972686,
-          "r2": 0.464726
+          "alpha": -0.080484,
+          "beta": 0.970876,
+          "r2": 0.463692
         },
-        "corr": 0.73688,
+        "corr": 0.735396,
         "folds_mejor_que_har": 0.875,
-        "shrink_medio": 0.776875
+        "shrink_medio": 0.779625
       },
       "checks": [
         {
           "check": "predice algo",
           "pass": true,
-          "detail": "R2 frente a la media = 0.562",
+          "detail": "R2 frente a la media = 0.560",
           "critical": true
         },
         {
           "check": "bate a HAR-RV",
           "pass": true,
-          "detail": "R2 frente a HAR = 0.144 (HAR da 0.488 sobre la media)",
+          "detail": "R2 frente a HAR = 0.142 (HAR da 0.487 sobre la media)",
           "critical": true
         },
         {
           "check": "la mejora no es ruido",
           "pass": true,
-          "detail": "Diebold-Mariano t=-11.46, p=0.0000",
+          "detail": "Diebold-Mariano t=-11.23, p=0.0000",
           "critical": true
         },
         {
           "check": "mejora también en QLIKE",
           "pass": true,
-          "detail": "QLIKE 0.4901 frente a 0.5551 de HAR",
+          "detail": "QLIKE 0.4925 frente a 0.5553 de HAR",
           "critical": true
         },
         {
           "check": "predicción bien escalada",
           "pass": true,
-          "detail": "Mincer-Zarnowitz beta = 1.053 (ideal 1.0)",
+          "detail": "Mincer-Zarnowitz beta = 1.050 (ideal 1.0)",
           "critical": false
         },
         {
@@ -2057,74 +2057,74 @@
         {
           "fold": 0,
           "test_start": "2009-02-09",
-          "test_end": "2011-04-27",
-          "r2_vs_media": 0.512608853425355,
+          "test_end": "2011-04-28",
+          "r2_vs_media": 0.5127868041675698,
           "r2_vs_har": 0.0,
-          "har_r2_vs_media": 0.512608853425355,
+          "har_r2_vs_media": 0.5127868041675698,
           "shrink": 0.0
         },
         {
           "fold": 1,
-          "test_start": "2011-04-28",
-          "test_end": "2013-07-18",
-          "r2_vs_media": 0.4900334355500643,
-          "r2_vs_har": 0.11236041147142906,
-          "har_r2_vs_media": 0.42548014865436445,
-          "shrink": 0.724
+          "test_start": "2011-04-29",
+          "test_end": "2013-07-22",
+          "r2_vs_media": 0.4913585528374216,
+          "r2_vs_har": 0.11069735763386945,
+          "har_r2_vs_media": 0.4280446015439049,
+          "shrink": 0.726
         },
         {
           "fold": 2,
-          "test_start": "2013-07-19",
-          "test_end": "2015-10-06",
-          "r2_vs_media": 0.5791771405927206,
-          "r2_vs_har": 0.18651637702638524,
-          "har_r2_vs_media": 0.4826904346654207,
-          "shrink": 0.833
+          "test_start": "2013-07-23",
+          "test_end": "2015-10-09",
+          "r2_vs_media": 0.5810367779787766,
+          "r2_vs_har": 0.20193721104530127,
+          "har_r2_vs_media": 0.4750247376274984,
+          "shrink": 0.858
         },
         {
           "fold": 3,
-          "test_start": "2015-10-07",
-          "test_end": "2017-12-22",
-          "r2_vs_media": 0.6543853707077221,
-          "r2_vs_har": 0.06701534055656022,
-          "har_r2_vs_media": 0.6295602228889273,
-          "shrink": 0.938
+          "test_start": "2015-10-12",
+          "test_end": "2017-12-29",
+          "r2_vs_media": 0.6497959019725559,
+          "r2_vs_har": 0.04065964407272904,
+          "har_r2_vs_media": 0.6349532302443934,
+          "shrink": 1.0
         },
         {
           "fold": 4,
-          "test_start": "2017-12-26",
-          "test_end": "2020-03-17",
-          "r2_vs_media": 0.6034727052583804,
-          "r2_vs_har": 0.19661893556123566,
-          "har_r2_vs_media": 0.5064268847080302,
-          "shrink": 0.793
+          "test_start": "2018-01-02",
+          "test_end": "2020-03-24",
+          "r2_vs_media": 0.6162836485464964,
+          "r2_vs_har": 0.1844369946354385,
+          "har_r2_vs_media": 0.5295074090787382,
+          "shrink": 0.774
         },
         {
           "fold": 5,
-          "test_start": "2020-03-18",
-          "test_end": "2022-06-03",
-          "r2_vs_media": 0.6192273520064169,
-          "r2_vs_har": 0.17111554239859983,
-          "har_r2_vs_media": 0.5406203548617005,
-          "shrink": 0.927
+          "test_start": "2020-03-25",
+          "test_end": "2022-06-13",
+          "r2_vs_media": 0.602760791491747,
+          "r2_vs_har": 0.17588840630542024,
+          "har_r2_vs_media": 0.5179788616643681,
+          "shrink": 0.906
         },
         {
           "fold": 6,
-          "test_start": "2022-06-06",
-          "test_end": "2024-08-26",
-          "r2_vs_media": 0.4339924375221821,
-          "r2_vs_har": 0.15184992149898668,
-          "har_r2_vs_media": 0.332656357848652,
+          "test_start": "2022-06-14",
+          "test_end": "2024-09-05",
+          "r2_vs_media": 0.42213533084650934,
+          "r2_vs_har": 0.15143828135811144,
+          "har_r2_vs_media": 0.3190069072661501,
           "shrink": 1.0
         },
         {
           "fold": 7,
-          "test_start": "2024-08-27",
-          "test_end": "2026-11-25",
-          "r2_vs_media": 0.48584537934970595,
-          "r2_vs_har": 0.2297707492046156,
-          "har_r2_vs_media": 0.3324654703526937,
-          "shrink": 1.0
+          "test_start": "2024-09-06",
+          "test_end": "2026-12-03",
+          "r2_vs_media": 0.4820049488395943,
+          "r2_vs_har": 0.2328991288888581,
+          "har_r2_vs_media": 0.32473671890100664,
+          "shrink": 0.973
         }
       ],
       "horizon": 1,
@@ -2134,28 +2134,28 @@
     "SPY@h5": {
       "verdict": "GO",
       "metrics": {
-        "n": 4475,
-        "r2_vs_media": 0.618153,
-        "har_r2_vs_media": 0.584687,
-        "r2_vs_har": 0.080581,
-        "qlike": 0.28853,
-        "qlike_har": 0.314135,
-        "qlike_mejora": 0.081509,
-        "dm_stat": -6.149671,
+        "n": 4480,
+        "r2_vs_media": 0.618264,
+        "har_r2_vs_media": 0.583724,
+        "r2_vs_har": 0.082975,
+        "qlike": 0.287671,
+        "qlike_har": 0.314325,
+        "qlike_mejora": 0.084795,
+        "dm_stat": -6.049,
         "dm_pvalue": 0.0,
         "mz": {
-          "alpha": 0.042578,
-          "beta": 1.020068,
-          "r2": 0.592455
+          "alpha": 0.047594,
+          "beta": 1.022246,
+          "r2": 0.59278
         },
         "mz_har": {
-          "alpha": -0.162674,
-          "beta": 0.934127,
-          "r2": 0.559407
+          "alpha": -0.168585,
+          "beta": 0.931685,
+          "r2": 0.558777
         },
-        "corr": 0.769711,
+        "corr": 0.769922,
         "folds_mejor_que_har": 0.75,
-        "shrink_medio": 0.345
+        "shrink_medio": 0.353125
       },
       "checks": [
         {
@@ -2167,25 +2167,25 @@
         {
           "check": "bate a HAR-RV",
           "pass": true,
-          "detail": "R2 frente a HAR = 0.081 (HAR da 0.585 sobre la media)",
+          "detail": "R2 frente a HAR = 0.083 (HAR da 0.584 sobre la media)",
           "critical": true
         },
         {
           "check": "la mejora no es ruido",
           "pass": true,
-          "detail": "Diebold-Mariano t=-6.15, p=0.0000",
+          "detail": "Diebold-Mariano t=-6.05, p=0.0000",
           "critical": true
         },
         {
           "check": "mejora también en QLIKE",
           "pass": true,
-          "detail": "QLIKE 0.2885 frente a 0.3141 de HAR",
+          "detail": "QLIKE 0.2877 frente a 0.3143 de HAR",
           "critical": true
         },
         {
           "check": "predicción bien escalada",
           "pass": true,
-          "detail": "Mincer-Zarnowitz beta = 1.020 (ideal 1.0)",
+          "detail": "Mincer-Zarnowitz beta = 1.022 (ideal 1.0)",
           "critical": false
         },
         {
@@ -2199,74 +2199,74 @@
         {
           "fold": 0,
           "test_start": "2009-02-09",
-          "test_end": "2011-04-27",
-          "r2_vs_media": 0.6726249270438536,
+          "test_end": "2011-04-28",
+          "r2_vs_media": 0.6727132257247102,
           "r2_vs_har": 0.0,
-          "har_r2_vs_media": 0.6726249270438536,
+          "har_r2_vs_media": 0.6727132257247102,
           "shrink": 0.0
         },
         {
           "fold": 1,
-          "test_start": "2011-04-28",
-          "test_end": "2013-07-18",
-          "r2_vs_media": 0.6506914282074312,
-          "r2_vs_har": 0.09461794159358483,
-          "har_r2_vs_media": 0.6141865541190477,
-          "shrink": 0.264
+          "test_start": "2011-04-29",
+          "test_end": "2013-07-22",
+          "r2_vs_media": 0.6505842256960841,
+          "r2_vs_har": 0.09069643491686175,
+          "har_r2_vs_media": 0.6157325367222457,
+          "shrink": 0.279
         },
         {
           "fold": 2,
-          "test_start": "2013-07-19",
-          "test_end": "2015-10-06",
-          "r2_vs_media": 0.5835884030972673,
-          "r2_vs_har": 0.08005301334854775,
-          "har_r2_vs_media": 0.547352616025795,
-          "shrink": 0.342
+          "test_start": "2013-07-23",
+          "test_end": "2015-10-09",
+          "r2_vs_media": 0.5834709322046248,
+          "r2_vs_har": 0.08964567636778831,
+          "har_r2_vs_media": 0.542453902856779,
+          "shrink": 0.359
         },
         {
           "fold": 3,
-          "test_start": "2015-10-07",
-          "test_end": "2017-12-22",
-          "r2_vs_media": 0.7175805610074917,
-          "r2_vs_har": -0.025853635962687527,
-          "har_r2_vs_media": 0.7246981157039243,
-          "shrink": 0.33
+          "test_start": "2015-10-12",
+          "test_end": "2017-12-29",
+          "r2_vs_media": 0.7187362256084235,
+          "r2_vs_har": -0.03618859813778719,
+          "har_r2_vs_media": 0.7285592845770965,
+          "shrink": 0.346
         },
         {
           "fold": 4,
-          "test_start": "2017-12-26",
-          "test_end": "2020-03-17",
-          "r2_vs_media": 0.5467473604870776,
-          "r2_vs_har": 0.05006593506598922,
-          "har_r2_vs_media": 0.5228588422666909,
-          "shrink": 0.25
+          "test_start": "2018-01-02",
+          "test_end": "2020-03-24",
+          "r2_vs_media": 0.5711624505902317,
+          "r2_vs_har": 0.05224788592666807,
+          "har_r2_vs_media": 0.5475214003304378,
+          "shrink": 0.258
         },
         {
           "fold": 5,
-          "test_start": "2020-03-18",
-          "test_end": "2022-06-03",
-          "r2_vs_media": 0.6081833137199366,
-          "r2_vs_har": 0.0643291257811236,
-          "har_r2_vs_media": 0.5812451823862075,
-          "shrink": 0.184
+          "test_start": "2020-03-25",
+          "test_end": "2022-06-13",
+          "r2_vs_media": 0.5859998199976444,
+          "r2_vs_har": 0.06070777961316387,
+          "har_r2_vs_media": 0.5592424050612763,
+          "shrink": 0.178
         },
         {
           "fold": 6,
-          "test_start": "2022-06-06",
-          "test_end": "2024-08-26",
-          "r2_vs_media": 0.6413567076119551,
-          "r2_vs_har": 0.22381707667025774,
-          "har_r2_vs_media": 0.5379397283703392,
-          "shrink": 0.694
+          "test_start": "2022-06-14",
+          "test_end": "2024-09-05",
+          "r2_vs_media": 0.6195182631286165,
+          "r2_vs_har": 0.20709655855706177,
+          "har_r2_vs_media": 0.5201411458386701,
+          "shrink": 0.705
         },
         {
           "fold": 7,
-          "test_start": "2024-08-27",
-          "test_end": "2026-11-20",
-          "r2_vs_media": 0.47937695598903474,
-          "r2_vs_har": 0.19004189973566765,
-          "har_r2_vs_media": 0.3572222515694845,
-          "shrink": 0.696
+          "test_start": "2024-09-06",
+          "test_end": "2026-11-30",
+          "r2_vs_media": 0.4889138910997036,
+          "r2_vs_har": 0.2159171293474237,
+          "har_r2_vs_media": 0.3481733525501842,
+          "shrink": 0.7
         }
       ],
       "horizon": 5,
@@ -2277,24 +2277,25 @@
   "resumen": {
     "h1": {
       "n": 8,
-      "mejora_media_sobre_har": 0.04725,
+      "mejora_media_sobre_har": 0.04796,
       "n_por_encima": 8,
-      "n_significativos": 3,
-      "n_go": 6,
+      "n_significativos": 4,
+      "n_go": 7,
       "tickers_go": [
         "AAPL",
         "AMZN",
         "META",
         "MSFT",
         "NVDA",
+        "QQQ",
         "SPY"
       ]
     },
     "h5": {
       "n": 8,
-      "mejora_media_sobre_har": 0.01629,
+      "mejora_media_sobre_har": 0.0188,
       "n_por_encima": 6,
-      "n_significativos": 2,
+      "n_significativos": 3,
       "n_go": 3,
       "tickers_go": [
         "META",
